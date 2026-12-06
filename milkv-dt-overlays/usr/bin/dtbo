@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/sh
 
 set -e
 
@@ -15,7 +15,7 @@ compile() {
   DST=$2
   [ -f "$SRC" ] || SRC="/usr/src/dt-overlays/$SRC"
   if [ -f "$SRC" ]; then
-    cpp -nostdinc -I$INC -undef -x assembler-with-cpp $SRC | dtc -@ -I dts -O dtb -o $DST -
+    tcc -E -P -I$INC -D__DTS__ $SRC | dtc -@ -I dts -O dtb -o $DST -
   else
     echo "File not found."
     exit 1

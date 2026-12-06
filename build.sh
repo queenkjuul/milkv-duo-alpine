@@ -1,15 +1,19 @@
-#! /bin/bash
+#! /bin/sh
 set -e
 
-RELEASE=jammy
-DEFAULT_HNAME=milkv-ubuntu
+BOARD=duo256m
+
+SERIES=v3.23
+RELEASE=3.23.4
+DEFAULT_HNAME=milkv-$BOARD
 DEFAULT_PASSWORD=milkv
-PKG_URL=http://ports.ubuntu.com/ubuntu-ports
-PKG_STE="main restricted universe multiverse"
-PKG_SRC="deb $PKG_URL $PKG_STE"
-BOARD=duos
-PPA_URL=https://ppa.launchpadcontent.net/queenkjuul/milkv-$BOARD/ubuntu
 OVERDRIVE=.od
+
+ROOTFS_SRC="https://dl-cdn.alpinelinux.org/alpine/$SERIES/releases/riscv64/alpine-minirootfs-$RELEASE-riscv64.tar.gz"
+
+PACKAGES="$PACKAGES u-boot-tools chrony dtc eudev udev-init-scripts \
+    haveged openssh linux-firmware-none linux-sophgo@testing \
+    bluez nano"
 
 FLAG=$1
 
@@ -22,7 +26,7 @@ build.sh - create an Ubuntu image for Milk-V Duo boards
     -h | --help     show this help
     -c | --custom   prompt for settings
 
-default hostname is "ubuntu-milkv" and default root password is "milkv"
+default hostname is "$DEFAULT_HNAME" and default root password is "$DEFAULT_PASSWORD"
 CPU overdrive is enabled by default (1050MHz vs 850MHz vendor default)
 EOF
     exit
@@ -44,48 +48,54 @@ else
     DISPLAY_PASSWORD="Changed by user"
 fi
 
+PASSWORD=$(echo -n "$PASSWORD" | openssl passwd -6 -stdin)
+
 [ "$OVERDRIVE" = ".od" ] && DISPLAY_OD="Enabled (1050MHz)" || DISPLAY_OD="Disabled (850MHz)"
 
 cat <<EOF
-==== Ubuntu for Milk-V Duo Boards ====
+==== Alpine for Milk-V Duo Boards ====
 Selected Configuration:
     Board:          $BOARD
-    Package Source: $PKG_URL
-    Package Suites: $PKG_STE
+    Series:         $SERIES
     Release:        $RELEASE
+    rootfs Source:  $ROOTFS_SRC
     Hostname:       $HNAME
     Password:       $DISPLAY_PASSWORD
     CPU Overdrive:  $DISPLAY_OD
 ======================================
 EOF
 
-echo "Running mmdebstrap"
+echo "Creating working directories"
 rm -rf rootfs
-mkdir -p rootfs
-mkdir -p images
-mmdebstrap --arch=riscv64 \
-            --mode=fakechroot \
-            --variant=standard \
-            --setup-hook=/usr/share/mmdebstrap/hooks/merged-usr/setup00.sh \
-            --setup-hook="cp *.deb rootfs/ 2>/dev/null || true" \
-            --setup-hook="copy-in ./queenkjuul-ubuntu-milkv-$BOARD.gpg /" \
-            --setup-hook="copy-in ./scripts/second-stage.sh /" \
-            --setup-hook="copy-in ./scripts/first-boot.sh /" \
-            --customize-hook='chroot "$1" /bin/bash -e /second-stage.sh '$BOARD' '$HNAME' '$PASSWORD \
-            $RELEASE rootfs \
-            "deb $PKG_URL jammy $PKG_STE" \
-            "deb $PKG_URL jammy-backports $PKG_STE" \
-            "deb $PKG_URL jammy-security $PKG_STE" \
-            "deb $PPA_URL jammy main"
+mkdir -p rootfs/etc/apk
+[ -d ./images ] || mkdir images
+
+echo -n "Fetching Alpine $RELEASE rootfs..."
+curl -sL "$ROOTFS_SRC" | tar --numeric-owner -pxz -C ./rootfs
+echo "OK."
+
+echo "Setting up target root filesystem..."
+cp scripts/second-stage.sh rootfs/second-stage.sh
+cp -r overlay/. rootfs/
+apk update
+apk add -p ./rootfs --initdb -U --arch riscv64 --allow-untrusted \
+    alpine-base $PACKAGES
+chroot rootfs /second-stage.sh
+
+echo "Setting root password"
+sed -i "s|^root:[^:]*:|root:$PASSWORD:|" ./rootfs/etc/shadow
 
 echo -n "Installing Bootloader..."
 cp rootfs/boot/boot.sd-* images/boot.sd
 cp milkv-bootloader/$BOARD/fip.bin$OVERDRIVE images/fip.bin
 echo "OK."
 
+echo "Setting Hostname to $HNAME"
+echo "$HNAME" > rootfs/etc/hostname
+
 echo "Generating SD Card Image..."
 dd if=/dev/zero of=images/swap.img bs=1M count=256
 mkswap images/swap.img
 fakeroot genimage --rootpath ./rootfs --config ./genimage.cfg --inputpath ./images
-mv images/ubuntu-milkv.img images/ubuntu-milkv-$BOARD.img
-echo "SD card image generated at ./images/ubuntu-milkv-$BOARD.img"
+mv images/alpine-milkv.img images/alpine-milkv-$RELEASE-$BOARD.img
+echo "SD card image generated at ./images/alpine-milkv-$RELEASE-$BOARD.img"

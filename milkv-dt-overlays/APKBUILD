@@ -1,0 +1,28 @@
+maintainer="Julie Hill <queenkjuul@pm.me>"
+
+pkgname=milkv-dt-overlays
+pkgver=0.1.1
+pkgrel=0
+arch="riscv64"
+pkgdesc="Tools for managing device tree overlays on Milk-V Duo boards"
+url="https://github.com/queenkjuul/milkv-duo-alpine"
+depends="sed dtc tcc u-boot-menu"
+makedepends="sed"
+options="!strip !check"
+license="GPL-3.0-or-later"
+source="usr/"
+builddir="$startdir"
+
+prepare() {
+  default_prepare
+}
+
+build() {
+  true
+}
+
+package() {
+  cd "$builddir"
+  mkdir -p "$pkgdir"
+  cp -r usr "$pkgdir"
+}

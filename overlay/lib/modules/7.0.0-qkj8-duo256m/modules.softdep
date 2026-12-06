@@ -1,0 +1,16 @@
+# Soft dependencies extracted from modules themselves.
+softdep cifs gcm
+softdep cifs ccm
+softdep cifs aead2
+softdep cifs cmac
+softdep cifs aes
+softdep cifs nls
+softdep cifs ecb
+softdep ksmbd pre: gcm
+softdep ksmbd pre: ccm
+softdep ksmbd pre: aead2
+softdep ksmbd pre: cmac
+softdep ksmbd pre: aes
+softdep ksmbd pre: nls
+softdep ksmbd pre: ecb
+softdep xts pre: ecb

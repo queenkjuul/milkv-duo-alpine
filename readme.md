@@ -10,6 +10,49 @@ Like my Ubuntu repo, I do intend to package mainline Linux 7.0, with my addition
 
 Just getting started. Proof of concept SD images exist on my computer and boot on the Duo. Still working out the initial images. This repo is 100% Ubuntu work, except for this portion of this document.
 
+# Process
+
+Following the steps here, for the most part:
+
+https://github.com/ruyisdk/support-matrix/blob/main/Duo256m/Alpine/README.md
+
+I am automating them with scripts, but otherwise, that's the basic setup.
+
+On top of that, I am setting up the built-in Ethernet, and I intend to set up the USB gadget scripts, build pinmux packages, and provide some provision for managing device tree overlays. 
+
+---
+
+**AI Disclosure**
+
+I am a software engineer, with extensive Linux experience, but I am new to the world of embedded computing. I have used AI extensively in this project, primarily for debugging, packaging, and generating sample configuration files, but also to a limited extent for generating code. There are small portions of purely AI generated code in this repo - specifically, the code which writes the WiFi enable pin register in `aic8800_bsp.c`, and similar code in `duos-usb-switch` for writing the USB host pin register. This code required applying concepts which are foreign to me, so my choices were largely "let the AI do it" or "live without it" - and with USB and WiFi, I was not willing to live without it.
+
+**This project's documentation is to remain 100% human-written under all circumstances. AI is exclusively for assisting with _code_.**
+
+`Assisted-By: Gemini:3-fast, Gemini:3.1-pro`
+
+---
+
+## What this is
+
+This is a monorepo set up with git submodules to pull in:
+
+- Linux 7.0 with all necessary Milk-V Duo S and 256M patches
+- Prebuilt vendor bootloader image and applicable patches
+- [`genimage` for building the SD image](https://github.com/pengutronix/genimage)
+- Scripts for generating an Alpine userspace rootfs
+
+# Partition Layout
+
+To match my Ubuntu images and keep all my bootloader builds pointed at the same partitions, I'm using this layout:
+
+- `mmcblk0p1`: 128MB, `/boot/vendor`, contains `boot.sd` and `fip.bin`
+- `mmcblk0p2`: 256MB, `swap`, off by default
+- `mmcblk0p3`: 512MB, `/`
+
+`/boot` lives on the root partition. `boot.sd` and `fip.bin` must reside on the first partition and it must be FAT32, so using it as the actual `/boot` directory would be very restrictive.
+
+You can modify `genimage.cfg` to suit -- you can probably get away with `64M / 0M / 400M` or so if you prefer -- but you will need a blank partition at `mmcblk0p2` to keep my provided bootloaders working correctly. 
+
 # **EVERYTHING BELOW THIS LINE IS IRRELEVANT AND SCHEDULED TO BE REMOVED**
 
 # Ubuntu and Mainline Linux on the Milk-V Duo S/256M RISC-V
@@ -36,9 +79,20 @@ I am a software engineer, with extensive Linux experience, but I am new to the w
 
 ---
 
-- [Ubuntu and Mainline Linux on the Milk-V Duo S/256M RISC-V](#ubuntu-and-mainline-linux-on-the-milk-v-duo-s256m-risc-v)
-  - [Pre-Built Image Downloads](#pre-built-image-downloads)
+# Credits
+
+[this guide from the ruyisdk docs](https://matrix.ruyisdk.org/reports/Duo256m-Alpine-README/)
+
+- [COMING SOON: Alpine Linux for Milk-V Duo RISC-V](#coming-soon-alpine-linux-for-milk-v-duo-risc-v)
+- [Status](#status)
+- [Process](#process)
   - [What this is](#what-this-is)
+- [Partition Layout](#partition-layout)
+- [**EVERYTHING BELOW THIS LINE IS IRRELEVANT AND SCHEDULED TO BE REMOVED**](#everything-below-this-line-is-irrelevant-and-scheduled-to-be-removed)
+- [Ubuntu and Mainline Linux on the Milk-V Duo S/256M RISC-V](#ubuntu-and-mainline-linux-on-the-milk-v-duo-s256m-risc-v)
+- [Credits](#credits)
+  - [Pre-Built Image Downloads](#pre-built-image-downloads)
+  - [What this is](#what-this-is-1)
   - [Features](#features)
   - [Missing Features](#missing-features)
   - [Using the System](#using-the-system)
@@ -67,7 +121,7 @@ I am a software engineer, with extensive Linux experience, but I am new to the w
       - [Manual Build Sequence](#manual-build-sequence)
   - [Goals](#goals)
     - [Stretch Goals](#stretch-goals)
-  - [Credits](#credits)
+  - [Credits](#credits-1)
   - [Setup](#setup-1)
   - [Before anything else](#before-anything-else)
   - [Creating the rootfs](#creating-the-rootfs)

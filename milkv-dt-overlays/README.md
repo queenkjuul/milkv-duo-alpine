@@ -24,7 +24,7 @@ Run `dtbo help` for more information.
 
 ## Manually Compiling
 
-`cpp -nostdinc -I/usr/src/dt-overlays/include -undef -x assembler-with-cpp my-overlay.dts | dtc -@ -I dts -O dtb -o /boot/dtbo/my-overlay.dtb -`
+`tcc -E -P -I/usr/src/dt-overlays/include -D__DTS__ assembler-with-cpp my-overlay.dts | dtc -@ -I dts -O dtb -o /boot/dtbo/my-overlay.dtb -`
 
 Then `/etc/default/u-boot` needs to be modified to enable them:
 

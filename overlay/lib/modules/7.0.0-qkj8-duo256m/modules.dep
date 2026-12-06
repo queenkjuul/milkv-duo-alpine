@@ -1,0 +1,2223 @@
+kernel/kernel/kheaders.ko:
+kernel/mm/zsmalloc.ko:
+kernel/fs/nfs_common/nfs_acl.ko: kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs_common/nfs_localio.ko: kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs_common/grace.ko:
+kernel/fs/nls/nls_cp737.ko:
+kernel/fs/nls/nls_cp775.ko:
+kernel/fs/nls/nls_cp850.ko:
+kernel/fs/nls/nls_cp852.ko:
+kernel/fs/nls/nls_cp855.ko:
+kernel/fs/nls/nls_cp857.ko:
+kernel/fs/nls/nls_cp860.ko:
+kernel/fs/nls/nls_cp861.ko:
+kernel/fs/nls/nls_cp862.ko:
+kernel/fs/nls/nls_cp863.ko:
+kernel/fs/nls/nls_cp864.ko:
+kernel/fs/nls/nls_cp865.ko:
+kernel/fs/nls/nls_cp866.ko:
+kernel/fs/nls/nls_cp869.ko:
+kernel/fs/nls/nls_cp874.ko:
+kernel/fs/nls/nls_cp932.ko:
+kernel/fs/nls/nls_euc-jp.ko:
+kernel/fs/nls/nls_cp936.ko:
+kernel/fs/nls/nls_cp949.ko:
+kernel/fs/nls/nls_cp950.ko:
+kernel/fs/nls/nls_cp1250.ko:
+kernel/fs/nls/nls_cp1251.ko:
+kernel/fs/nls/nls_ascii.ko:
+kernel/fs/nls/nls_iso8859-2.ko:
+kernel/fs/nls/nls_iso8859-3.ko:
+kernel/fs/nls/nls_iso8859-4.ko:
+kernel/fs/nls/nls_iso8859-5.ko:
+kernel/fs/nls/nls_iso8859-6.ko:
+kernel/fs/nls/nls_iso8859-7.ko:
+kernel/fs/nls/nls_cp1255.ko:
+kernel/fs/nls/nls_iso8859-9.ko:
+kernel/fs/nls/nls_iso8859-13.ko:
+kernel/fs/nls/nls_iso8859-14.ko:
+kernel/fs/nls/nls_iso8859-15.ko:
+kernel/fs/nls/nls_koi8-r.ko:
+kernel/fs/nls/nls_koi8-u.ko:
+kernel/fs/nls/nls_koi8-ru.ko:
+kernel/fs/nls/nls_utf8.ko:
+kernel/fs/nls/mac-celtic.ko:
+kernel/fs/nls/mac-centeuro.ko:
+kernel/fs/nls/mac-croatian.ko:
+kernel/fs/nls/mac-cyrillic.ko:
+kernel/fs/nls/mac-gaelic.ko:
+kernel/fs/nls/mac-greek.ko:
+kernel/fs/nls/mac-iceland.ko:
+kernel/fs/nls/mac-inuit.ko:
+kernel/fs/nls/mac-romanian.ko:
+kernel/fs/nls/mac-roman.ko:
+kernel/fs/nls/mac-turkish.ko:
+kernel/fs/nls/nls_ucs2_utils.ko:
+kernel/fs/unicode/utf8data.ko:
+kernel/fs/binfmt_misc.ko:
+kernel/fs/dlm/dlm.ko:
+kernel/fs/netfs/netfs.ko:
+kernel/fs/coda/coda.ko:
+kernel/fs/minix/minix.ko:
+kernel/fs/exfat/exfat.ko:
+kernel/fs/isofs/isofs.ko: kernel/drivers/cdrom/cdrom.ko
+kernel/fs/hfsplus/hfsplus.ko: kernel/drivers/cdrom/cdrom.ko
+kernel/fs/hfs/hfs.ko: kernel/drivers/cdrom/cdrom.ko
+kernel/fs/nfs/nfs.ko: kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/nfsv2.ko: kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/nfsv3.ko: kernel/fs/nfs_common/nfs_acl.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/nfsv4.ko: kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/filelayout/nfs_layout_nfsv41_files.ko: kernel/fs/nfs/nfsv4.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/blocklayout/blocklayoutdriver.ko: kernel/fs/nfs/nfsv4.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfs/flexfilelayout/nfs_layout_flexfiles.ko: kernel/fs/nfs/nfsv4.ko kernel/fs/nfs/nfs.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/nfsd/nfsd.ko: kernel/net/sunrpc/auth_gss/auth_rpcgss.ko kernel/fs/nfs_common/nfs_acl.ko kernel/fs/lockd/lockd.ko kernel/fs/nfs_common/grace.ko kernel/fs/nfs_common/nfs_localio.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/lockd/lockd.ko: kernel/fs/nfs_common/grace.ko kernel/net/sunrpc/sunrpc.ko
+kernel/fs/smb/common/cifs_md4.ko:
+kernel/fs/smb/client/cifs.ko: kernel/fs/nls/nls_ucs2_utils.ko kernel/lib/crypto/libarc4.ko kernel/fs/netfs/netfs.ko kernel/fs/smb/common/cifs_md4.ko
+kernel/fs/smb/server/ksmbd.ko: kernel/fs/nls/nls_ucs2_utils.ko kernel/lib/crypto/libarc4.ko
+kernel/fs/hpfs/hpfs.ko:
+kernel/fs/ntfs3/ntfs3.ko:
+kernel/fs/affs/affs.ko:
+kernel/fs/fuse/fuse.ko:
+kernel/fs/overlayfs/overlay.ko:
+kernel/fs/udf/udf.ko: kernel/drivers/cdrom/cdrom.ko
+kernel/fs/jfs/jfs.ko: kernel/fs/nls/nls_ucs2_utils.ko
+kernel/fs/xfs/xfs.ko:
+kernel/fs/afs/kafs.ko: kernel/net/rxrpc/rxrpc.ko kernel/net/ipv6/ip6_udp_tunnel.ko kernel/net/ipv4/udp_tunnel.ko kernel/fs/netfs/netfs.ko
+kernel/fs/btrfs/btrfs.ko: kernel/crypto/xor.ko kernel/lib/crypto/libblake2b.ko kernel/lib/lzo/lzo_compress.ko kernel/lib/zlib_deflate/zlib_deflate.ko kernel/lib/raid6/raid6_pq.ko
+kernel/fs/f2fs/f2fs.ko:
+kernel/crypto/crypto_null.ko:
+kernel/crypto/xts.ko:
+kernel/crypto/deflate.ko: kernel/lib/zlib_deflate/zlib_deflate.ko
+kernel/crypto/michael_mic.ko:
+kernel/crypto/lzo.ko: kernel/lib/lzo/lzo_compress.ko
+kernel/crypto/lzo-rle.ko: kernel/lib/lzo/lzo_compress.ko
+kernel/crypto/lz4.ko: kernel/lib/lz4/lz4_compress.ko
+kernel/crypto/lz4hc.ko: kernel/lib/lz4/lz4hc_compress.ko
+kernel/crypto/842.ko: kernel/lib/842/842_decompress.ko kernel/lib/842/842_compress.ko
+kernel/crypto/zstd.ko:
+kernel/crypto/xor.ko:
+kernel/crypto/async_tx/async_tx.ko:
+kernel/crypto/async_tx/async_memcpy.ko: kernel/crypto/async_tx/async_tx.ko
+kernel/crypto/async_tx/async_xor.ko: kernel/crypto/async_tx/async_tx.ko kernel/crypto/xor.ko
+kernel/crypto/async_tx/async_pq.ko: kernel/crypto/async_tx/async_xor.ko kernel/crypto/async_tx/async_tx.ko kernel/crypto/xor.ko kernel/lib/raid6/raid6_pq.ko
+kernel/crypto/async_tx/async_raid6_recov.ko: kernel/crypto/async_tx/async_memcpy.ko kernel/crypto/async_tx/async_pq.ko kernel/crypto/async_tx/async_xor.ko kernel/crypto/async_tx/async_tx.ko kernel/crypto/xor.ko kernel/lib/raid6/raid6_pq.ko
+kernel/block/mq-deadline.ko:
+kernel/block/kyber-iosched.ko:
+kernel/lib/crc/crc8.ko:
+kernel/lib/crc/crc-ccitt.ko:
+kernel/lib/crypto/libarc4.ko:
+kernel/lib/crypto/libblake2b.ko:
+kernel/lib/crypto/libchacha20poly1305.ko:
+kernel/lib/crypto/libcurve25519.ko:
+kernel/lib/lzo/lzo_compress.ko:
+kernel/lib/lz4/lz4_compress.ko:
+kernel/lib/lz4/lz4hc_compress.ko:
+kernel/lib/842/842_compress.ko:
+kernel/lib/842/842_decompress.ko:
+kernel/lib/zlib_deflate/zlib_deflate.ko:
+kernel/lib/raid6/raid6_pq.ko:
+kernel/drivers/gpio/gpio-regmap.ko:
+kernel/drivers/gpio/dev-sync-probe.ko:
+kernel/drivers/gpio/gpio-74x164.ko:
+kernel/drivers/gpio/gpio-adnp.ko:
+kernel/drivers/gpio/gpio-aggregator.ko: kernel/drivers/gpio/dev-sync-probe.ko
+kernel/drivers/gpio/gpio-ds4520.ko: kernel/drivers/gpio/gpio-regmap.ko
+kernel/drivers/gpio/gpio-fxl6408.ko: kernel/drivers/gpio/gpio-regmap.ko
+kernel/drivers/gpio/gpio-gw-pld.ko:
+kernel/drivers/gpio/gpio-latch.ko:
+kernel/drivers/gpio/gpio-line-mux.ko:
+kernel/drivers/gpio/gpio-max3191x.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/gpio/gpio-max7300.ko: kernel/drivers/gpio/gpio-max730x.ko
+kernel/drivers/gpio/gpio-max7301.ko: kernel/drivers/gpio/gpio-max730x.ko
+kernel/drivers/gpio/gpio-max730x.ko:
+kernel/drivers/gpio/gpio-max732x.ko:
+kernel/drivers/gpio/gpio-mc33880.ko:
+kernel/drivers/gpio/gpio-mockup.ko:
+kernel/drivers/gpio/gpio-mpsse.ko:
+kernel/drivers/gpio/gpio-pca953x.ko:
+kernel/drivers/gpio/gpio-pca9570.ko:
+kernel/drivers/gpio/gpio-pcf857x.ko:
+kernel/drivers/gpio/gpio-pisosr.ko:
+kernel/drivers/gpio/gpio-qixis-fpga.ko: kernel/drivers/gpio/gpio-regmap.ko
+kernel/drivers/gpio/gpio-sim.ko: kernel/drivers/gpio/dev-sync-probe.ko
+kernel/drivers/gpio/gpio-tpic2810.ko:
+kernel/drivers/gpio/gpio-xra1403.ko:
+kernel/drivers/leds/flash/leds-aat1290.ko:
+kernel/drivers/leds/flash/leds-as3645a.ko:
+kernel/drivers/leds/flash/leds-ktd2692.ko:
+kernel/drivers/leds/flash/leds-lm3601x.ko:
+kernel/drivers/leds/flash/leds-rt4505.ko:
+kernel/drivers/leds/flash/leds-rt8515.ko:
+kernel/drivers/leds/flash/leds-sgm3140.ko:
+kernel/drivers/leds/flash/leds-sy7802.ko:
+kernel/drivers/leds/flash/leds-tps6131x.ko:
+kernel/drivers/leds/led-class-multicolor.ko:
+kernel/drivers/leds/leds-an30259a.ko:
+kernel/drivers/leds/leds-aw200xx.ko:
+kernel/drivers/leds/leds-aw2013.ko:
+kernel/drivers/leds/leds-bcm6328.ko:
+kernel/drivers/leds/leds-bcm6358.ko:
+kernel/drivers/leds/leds-bd2606mvv.ko:
+kernel/drivers/leds/leds-bd2802.ko:
+kernel/drivers/leds/leds-blinkm.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-is31fl319x.ko:
+kernel/drivers/leds/leds-is31fl32xx.ko:
+kernel/drivers/leds/leds-lm3530.ko:
+kernel/drivers/leds/leds-lm3532.ko:
+kernel/drivers/leds/leds-lm355x.ko:
+kernel/drivers/leds/leds-lm3642.ko:
+kernel/drivers/leds/leds-lm3692x.ko:
+kernel/drivers/leds/leds-lm3697.ko: kernel/drivers/leds/leds-ti-lmu-common.ko
+kernel/drivers/leds/leds-lp3944.ko:
+kernel/drivers/leds/leds-lp3952.ko:
+kernel/drivers/leds/leds-lp50xx.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp5521.ko: kernel/drivers/leds/leds-lp55xx-common.ko kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp5523.ko: kernel/drivers/leds/leds-lp55xx-common.ko kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp5562.ko: kernel/drivers/leds/leds-lp55xx-common.ko kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp5569.ko: kernel/drivers/leds/leds-lp55xx-common.ko kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp55xx-common.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp8501.ko: kernel/drivers/leds/leds-lp55xx-common.ko kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/leds-lp8860.ko:
+kernel/drivers/leds/leds-lp8864.ko:
+kernel/drivers/leds/leds-lt3593.ko:
+kernel/drivers/leds/leds-mlxreg.ko:
+kernel/drivers/leds/leds-pca9532.ko:
+kernel/drivers/leds/leds-pca955x.ko:
+kernel/drivers/leds/leds-pca963x.ko:
+kernel/drivers/leds/leds-pca995x.ko:
+kernel/drivers/leds/leds-pwm.ko:
+kernel/drivers/leds/leds-regulator.ko:
+kernel/drivers/leds/leds-st1202.ko:
+kernel/drivers/leds/leds-tca6507.ko:
+kernel/drivers/leds/leds-ti-lmu-common.ko:
+kernel/drivers/leds/leds-tlc591xx.ko:
+kernel/drivers/leds/leds-cr0014114.ko:
+kernel/drivers/leds/leds-dac124s085.ko:
+kernel/drivers/leds/leds-el15203000.ko:
+kernel/drivers/leds/leds-spi-byte.ko:
+kernel/drivers/leds/uleds.ko:
+kernel/drivers/leds/rgb/leds-group-multicolor.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/rgb/leds-ktd202x.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/rgb/leds-lp5812.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/rgb/leds-ncp5623.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/leds/rgb/leds-pwm-multicolor.ko: kernel/drivers/leds/led-class-multicolor.ko
+kernel/drivers/video/backlight/ams369fg06.ko: kernel/drivers/video/backlight/backlight.ko kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/lcd.ko:
+kernel/drivers/video/backlight/hx8357.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/ili922x.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/ili9320.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/l4f00242t03.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/lms283gf05.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/lms501kf03.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/ltv350qv.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/otm3225a.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/platform_lcd.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/tdo24m.ko: kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/vgg2432a4.ko: kernel/drivers/video/backlight/ili9320.ko kernel/drivers/video/backlight/lcd.ko
+kernel/drivers/video/backlight/adp8860_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/adp8870_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/aw99706.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/bd6107.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/backlight.ko:
+kernel/drivers/video/backlight/gpio_backlight.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/ktd253-backlight.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/ktd2801-backlight.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/ktz8866.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/lm3509_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/lm3630a_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/lm3639_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/lp855x_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/lv5207lp.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/mp3309c.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/pwm_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/qcom-wled.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/arcxcnn_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/backlight/led_bl.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/video/fbdev/metronomefb.ko:
+kernel/drivers/video/fbdev/udlfb.ko:
+kernel/drivers/video/fbdev/smscufx.ko:
+kernel/drivers/soc/qcom/qmi_helpers.ko:
+kernel/drivers/tty/ttynull.ko:
+kernel/drivers/char/hw_random/timeriomem-rng.ko:
+kernel/drivers/block/brd.ko:
+kernel/drivers/block/nbd.ko:
+kernel/drivers/block/zram/zram.ko: kernel/mm/zsmalloc.ko kernel/lib/lzo/lzo_compress.ko
+kernel/drivers/misc/eeprom/at24.ko:
+kernel/drivers/misc/eeprom/max6875.ko:
+kernel/drivers/misc/eeprom/eeprom_93cx6.ko:
+kernel/drivers/misc/eeprom/eeprom_93xx46.ko:
+kernel/drivers/misc/eeprom/idt_89hpesx.ko:
+kernel/drivers/misc/eeprom/ee1004.ko:
+kernel/drivers/misc/eeprom/m24lr.ko:
+kernel/drivers/misc/lis3lv02d/lis3lv02d.ko:
+kernel/drivers/misc/lis3lv02d/lis3lv02d_spi.ko: kernel/drivers/misc/lis3lv02d/lis3lv02d.ko
+kernel/drivers/misc/lis3lv02d/lis3lv02d_i2c.ko: kernel/drivers/misc/lis3lv02d/lis3lv02d.ko
+kernel/drivers/misc/cardreader/rtsx_usb.ko:
+kernel/drivers/misc/ad525x_dpot.ko:
+kernel/drivers/misc/ad525x_dpot-i2c.ko: kernel/drivers/misc/ad525x_dpot.ko
+kernel/drivers/misc/ad525x_dpot-spi.ko: kernel/drivers/misc/ad525x_dpot.ko
+kernel/drivers/misc/dummy-irq.ko:
+kernel/drivers/misc/ics932s401.ko:
+kernel/drivers/misc/ti_fpc202.ko: kernel/drivers/i2c/i2c-atr.ko
+kernel/drivers/misc/bh1770glc.ko:
+kernel/drivers/misc/apds990x.ko:
+kernel/drivers/misc/enclosure.ko:
+kernel/drivers/misc/apds9802als.ko:
+kernel/drivers/misc/isl29003.ko:
+kernel/drivers/misc/isl29020.ko:
+kernel/drivers/misc/tsl2550.ko:
+kernel/drivers/misc/ds1682.ko:
+kernel/drivers/misc/c2port/core.ko:
+kernel/drivers/misc/hmc6352.ko:
+kernel/drivers/misc/altera-stapl/altera-stapl.ko:
+kernel/drivers/misc/lattice-ecp3-config.ko:
+kernel/drivers/mfd/simple-mfd-i2c.ko:
+kernel/drivers/nfc/fdp/fdp.ko: kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/fdp/fdp_i2c.ko: kernel/drivers/nfc/fdp/fdp.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/pn533/pn533.ko: kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/pn533/pn533_usb.ko: kernel/drivers/nfc/pn533/pn533.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/pn533/pn533_i2c.ko: kernel/drivers/nfc/pn533/pn533.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/port100.ko: kernel/net/nfc/nfc_digital.ko kernel/lib/crc/crc-ccitt.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nfcmrvl/nfcmrvl.ko: kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nfcmrvl/nfcmrvl_usb.ko: kernel/drivers/nfc/nfcmrvl/nfcmrvl.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nfcmrvl/nfcmrvl_uart.ko: kernel/net/nfc/nci/nci_uart.ko kernel/drivers/nfc/nfcmrvl/nfcmrvl.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nfcmrvl/nfcmrvl_i2c.ko: kernel/drivers/nfc/nfcmrvl/nfcmrvl.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nfcmrvl/nfcmrvl_spi.ko: kernel/net/nfc/nci/nci_spi.ko kernel/drivers/nfc/nfcmrvl/nfcmrvl.ko kernel/lib/crc/crc-ccitt.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/trf7970a.ko: kernel/net/nfc/nfc_digital.ko kernel/lib/crc/crc-ccitt.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/st-nci/st-nci.ko: kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/st-nci/st-nci_i2c.ko: kernel/drivers/nfc/st-nci/st-nci.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/st-nci/st-nci_spi.ko: kernel/drivers/nfc/st-nci/st-nci.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nxp-nci/nxp-nci.ko: kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/nxp-nci/nxp-nci_i2c.ko: kernel/drivers/nfc/nxp-nci/nxp-nci.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/s3fwrn5/s3fwrn5.ko: kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/s3fwrn5/s3fwrn5_i2c.ko: kernel/drivers/nfc/s3fwrn5/s3fwrn5.ko kernel/net/nfc/nci/nci.ko kernel/net/nfc/nfc.ko
+kernel/drivers/nfc/st95hf/st95hf.ko: kernel/net/nfc/nfc_digital.ko kernel/lib/crc/crc-ccitt.ko kernel/net/nfc/nfc.ko
+kernel/drivers/scsi/scsi_transport_iscsi.ko:
+kernel/drivers/scsi/libiscsi.ko: kernel/drivers/scsi/scsi_transport_iscsi.ko
+kernel/drivers/scsi/libiscsi_tcp.ko: kernel/drivers/scsi/libiscsi.ko kernel/drivers/scsi/scsi_transport_iscsi.ko
+kernel/drivers/scsi/iscsi_tcp.ko: kernel/drivers/scsi/libiscsi_tcp.ko kernel/drivers/scsi/libiscsi.ko kernel/drivers/scsi/scsi_transport_iscsi.ko
+kernel/drivers/scsi/iscsi_boot_sysfs.ko:
+kernel/drivers/scsi/st.ko:
+kernel/drivers/scsi/sd_mod.ko:
+kernel/drivers/scsi/sr_mod.ko: kernel/drivers/cdrom/cdrom.ko
+kernel/drivers/scsi/sg.ko:
+kernel/drivers/scsi/ch.ko:
+kernel/drivers/scsi/ses.ko: kernel/drivers/misc/enclosure.ko
+kernel/drivers/spi/spi-loopback-test.ko:
+kernel/drivers/spi/spi-ch341.ko:
+kernel/drivers/spi/spi-offload-trigger-pwm.ko:
+kernel/drivers/spi/spi-offload-trigger-adi-util-sigma-delta.ko:
+kernel/drivers/net/phy/phy_package.ko:
+kernel/drivers/net/phy/ax88796b.ko:
+kernel/drivers/net/phy/micrel.ko: kernel/drivers/net/phy/phy_package.ko
+kernel/drivers/net/phy/microchip.ko:
+kernel/drivers/net/phy/smsc.ko:
+kernel/drivers/net/ethernet/asix/ax88796c.ko:
+kernel/drivers/net/ethernet/cadence/macb.ko:
+kernel/drivers/net/ethernet/broadcom/b44.ko: kernel/drivers/ssb/ssb.ko
+kernel/drivers/net/ethernet/cortina/gemini.ko:
+kernel/drivers/net/ethernet/litex/litex_liteeth.ko:
+kernel/drivers/net/ethernet/mellanox/mlxfw/mlxfw.ko:
+kernel/drivers/net/ethernet/micrel/ks8842.ko:
+kernel/drivers/net/ethernet/micrel/ks8851_common.ko: kernel/drivers/misc/eeprom/eeprom_93cx6.ko
+kernel/drivers/net/ethernet/micrel/ks8851_spi.ko: kernel/drivers/net/ethernet/micrel/ks8851_common.ko kernel/drivers/misc/eeprom/eeprom_93cx6.ko
+kernel/drivers/net/ethernet/micrel/ks8851_par.ko: kernel/drivers/net/ethernet/micrel/ks8851_common.ko kernel/drivers/misc/eeprom/eeprom_93cx6.ko
+kernel/drivers/net/ethernet/microchip/enc28j60.ko:
+kernel/drivers/net/ethernet/microchip/encx24j600.ko: kernel/drivers/net/ethernet/microchip/encx24j600-regmap.ko
+kernel/drivers/net/ethernet/microchip/encx24j600-regmap.ko:
+kernel/drivers/net/ethernet/microchip/lan865x/lan865x.ko: kernel/drivers/net/ethernet/oa_tc6.ko
+kernel/drivers/net/ethernet/qualcomm/emac/qcom-emac.ko:
+kernel/drivers/net/ethernet/qualcomm/qca_7k_common.ko:
+kernel/drivers/net/ethernet/qualcomm/qcaspi.ko: kernel/drivers/net/ethernet/qualcomm/qca_7k_common.ko
+kernel/drivers/net/ethernet/samsung/sxgbe/samsung-sxgbe.ko:
+kernel/drivers/net/ethernet/stmicro/stmmac/dwmac-dwc-qos-eth.ko:
+kernel/drivers/net/ethernet/vertexcom/mse102x.ko:
+kernel/drivers/net/ethernet/wiznet/w5100.ko:
+kernel/drivers/net/ethernet/wiznet/w5100-spi.ko: kernel/drivers/net/ethernet/wiznet/w5100.ko
+kernel/drivers/net/ethernet/wiznet/w5300.ko:
+kernel/drivers/net/ethernet/xilinx/ll_temac.ko:
+kernel/drivers/net/ethernet/xilinx/xilinx_emaclite.ko:
+kernel/drivers/net/ethernet/ethoc.ko:
+kernel/drivers/net/ethernet/oa_tc6.ko:
+kernel/drivers/net/wireless/ath/ath9k/ath9k.ko: kernel/drivers/net/wireless/ath/ath9k/ath9k_common.ko kernel/drivers/net/wireless/ath/ath9k/ath9k_hw.ko kernel/drivers/net/wireless/ath/ath.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/ath9k/ath9k_hw.ko: kernel/drivers/net/wireless/ath/ath.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/ath/ath9k/ath9k_common.ko: kernel/drivers/net/wireless/ath/ath9k/ath9k_hw.ko kernel/drivers/net/wireless/ath/ath.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/ath/ath9k/ath9k_htc.ko: kernel/drivers/net/wireless/ath/ath9k/ath9k_common.ko kernel/drivers/net/wireless/ath/ath9k/ath9k_hw.ko kernel/drivers/net/wireless/ath/ath.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/carl9170/carl9170.ko: kernel/drivers/net/wireless/ath/ath.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/ath6kl/ath6kl_core.ko: kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/ath/ath6kl/ath6kl_usb.ko: kernel/drivers/net/wireless/ath/ath6kl/ath6kl_core.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/ath/ar5523/ar5523.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/ath10k/ath10k_core.ko: kernel/drivers/hwmon/hwmon.ko kernel/drivers/net/wireless/ath/ath.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/ath10k/ath10k_usb.ko: kernel/drivers/net/wireless/ath/ath10k/ath10k_core.ko kernel/drivers/hwmon/hwmon.ko kernel/drivers/net/wireless/ath/ath.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/wcn36xx/wcn36xx.ko: kernel/drivers/rpmsg/rpmsg_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/ath11k/ath11k.ko: kernel/drivers/soc/qcom/qmi_helpers.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ath/ath.ko: kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/atmel/at76c50x-usb.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/broadcom/b43legacy/b43legacy.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/drivers/ssb/ssb.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko:
+kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko: kernel/drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/wcc/brcmfmac-wcc.ko: kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko kernel/drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/cyw/brcmfmac-cyw.ko: kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko kernel/drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/bca/brcmfmac-bca.ko: kernel/drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko kernel/drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/marvell/libertas/libertas.ko: kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/marvell/libertas/usb8xxx.ko: kernel/drivers/net/wireless/marvell/libertas/libertas.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/marvell/libertas/libertas_spi.ko: kernel/drivers/net/wireless/marvell/libertas/libertas.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/marvell/libertas_tf/libertas_tf.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/marvell/libertas_tf/libertas_tf_usb.ko: kernel/drivers/net/wireless/marvell/libertas_tf/libertas_tf.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/marvell/mwifiex/mwifiex.ko: kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/marvell/mwifiex/mwifiex_sdio.ko: kernel/drivers/net/wireless/marvell/mwifiex/mwifiex.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/marvell/mwifiex/mwifiex_usb.ko: kernel/drivers/net/wireless/marvell/mwifiex/mwifiex.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/mediatek/mt7601u/mt7601u.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76x02-lib.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76x02-usb.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76x02-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt792x-lib.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt792x-usb.ko: kernel/drivers/net/wireless/mediatek/mt76/mt792x-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76x0/mt76x0u.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76x0/mt76x0-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt76x02-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76x02-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76x0/mt76x0-common.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76x02-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76x2/mt76x2-common.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76x02-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt76x2/mt76x2u.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76x2/mt76x2-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt76x02-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76x02-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7615/mt7615-common.ko: kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7615/mt7663-usb-sdio-common.ko: kernel/drivers/net/wireless/mediatek/mt76/mt7615/mt7615-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7615/mt7663u.ko: kernel/drivers/net/wireless/mediatek/mt76/mt7615/mt7663-usb-sdio-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt7615/mt7615-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7921/mt7921-common.ko: kernel/drivers/net/wireless/mediatek/mt76/mt792x-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7921/mt7921u.ko: kernel/drivers/net/wireless/mediatek/mt76/mt7921/mt7921-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt792x-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt792x-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7925/mt7925-common.ko: kernel/drivers/net/wireless/mediatek/mt76/mt792x-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/mediatek/mt76/mt7925/mt7925u.ko: kernel/drivers/net/wireless/mediatek/mt76/mt7925/mt7925-common.ko kernel/drivers/net/wireless/mediatek/mt76/mt792x-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt792x-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko kernel/drivers/net/wireless/mediatek/mt76/mt76-usb.ko kernel/drivers/net/wireless/mediatek/mt76/mt76.ko kernel/drivers/hwmon/hwmon.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/microchip/wilc1000/wilc1000.ko: kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/microchip/wilc1000/wilc1000-spi.ko: kernel/drivers/net/wireless/microchip/wilc1000/wilc1000.ko kernel/net/wireless/cfg80211.ko
+kernel/drivers/net/wireless/purelifi/plfxlc/plfxlc.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ralink/rt2x00/rt2x00lib.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ralink/rt2x00/rt2x00usb.ko: kernel/drivers/net/wireless/ralink/rt2x00/rt2x00lib.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ralink/rt2x00/rt2800lib.ko: kernel/drivers/net/wireless/ralink/rt2x00/rt2x00lib.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crc/crc-ccitt.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ralink/rt2x00/rt2500usb.ko: kernel/drivers/net/wireless/ralink/rt2x00/rt2x00usb.ko kernel/drivers/net/wireless/ralink/rt2x00/rt2x00lib.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ralink/rt2x00/rt73usb.ko: kernel/drivers/net/wireless/ralink/rt2x00/rt2x00usb.ko kernel/drivers/net/wireless/ralink/rt2x00/rt2x00lib.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ralink/rt2x00/rt2800usb.ko: kernel/drivers/net/wireless/ralink/rt2x00/rt2800lib.ko kernel/drivers/net/wireless/ralink/rt2x00/rt2x00usb.ko kernel/drivers/net/wireless/ralink/rt2x00/rt2x00lib.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crc/crc-ccitt.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtl818x/rtl8187/rtl8187.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/drivers/misc/eeprom/eeprom_93cx6.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtlwifi/rtl_usb.ko: kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common.ko: kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192cu/rtl8192cu.ko: kernel/drivers/net/wireless/realtek/rtlwifi/rtl_usb.ko kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192c/rtl8192c-common.ko kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192d/rtl8192d-common.ko: kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192du/rtl8192du.ko: kernel/drivers/net/wireless/realtek/rtlwifi/rtl8192d/rtl8192d-common.ko kernel/drivers/net/wireless/realtek/rtlwifi/rtl_usb.ko kernel/drivers/net/wireless/realtek/rtlwifi/rtlwifi.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtl8xxxu/rtl8xxxu.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8822b.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8822bu.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8822b.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8822c.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8822cu.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8822c.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8723x.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8723d.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8723x.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8723du.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8723d.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_8723x.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8821c.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8821cu.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8821c.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_88xxa.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8821a.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_88xxa.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8812a.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_88xxa.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8821au.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8821a.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_88xxa.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8812au.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8812a.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_88xxa.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8814a.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_8814au.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_8814a.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw88/rtw88_usb.ko: kernel/drivers/net/wireless/realtek/rtw88/rtw88_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8851b.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8851bu.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_usb.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_8851b.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852a.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852au.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852a.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_usb.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852b_common.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852b.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852b_common.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852bu.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852b.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852b_common.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_usb.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852c.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852cu.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_8852c.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_usb.ko kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/realtek/rtw89/rtw89_usb.ko: kernel/drivers/net/wireless/realtek/rtw89/rtw89_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/rsi/rsi_91x.ko: kernel/drivers/bluetooth/btrsi.ko kernel/net/bluetooth/bluetooth.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/rsi/rsi_usb.ko: kernel/drivers/net/wireless/rsi/rsi_91x.ko kernel/drivers/bluetooth/btrsi.ko kernel/net/bluetooth/bluetooth.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/silabs/wfx/wfx.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/st/cw1200/cw1200_core.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/st/cw1200/cw1200_wlan_spi.ko: kernel/drivers/net/wireless/st/cw1200/cw1200_core.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ti/wlcore/wlcore.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ti/wlcore/wlcore_spi.ko:
+kernel/drivers/net/wireless/ti/wl12xx/wl12xx.ko: kernel/drivers/net/wireless/ti/wlcore/wlcore.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ti/wl1251/wl1251.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ti/wl1251/wl1251_spi.ko: kernel/drivers/net/wireless/ti/wl1251/wl1251.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/ti/wl18xx/wl18xx.ko: kernel/drivers/net/wireless/ti/wlcore/wlcore.ko kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/wireless/zydas/zd1211rw/zd1211rw.ko: kernel/net/mac80211/mac80211.ko kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/drivers/net/bonding/bonding.ko: kernel/net/ipv6/ipv6.ko
+kernel/drivers/net/ipvlan/ipvlan.ko: kernel/net/ipv6/ipv6.ko
+kernel/drivers/net/ipvlan/ipvtap.ko: kernel/drivers/net/ipvlan/ipvlan.ko kernel/drivers/net/tap.ko kernel/net/ipv6/ipv6.ko
+kernel/drivers/net/dummy.ko:
+kernel/drivers/net/wireguard/wireguard.ko: kernel/lib/crypto/libcurve25519.ko kernel/lib/crypto/libchacha20poly1305.ko kernel/net/ipv6/ipv6.ko kernel/net/ipv6/ip6_udp_tunnel.ko kernel/net/ipv4/udp_tunnel.ko
+kernel/drivers/net/macvlan.ko:
+kernel/drivers/net/macvtap.ko: kernel/drivers/net/macvlan.ko kernel/drivers/net/tap.ko
+kernel/drivers/net/mdio.ko:
+kernel/drivers/net/tun.ko:
+kernel/drivers/net/tap.ko:
+kernel/drivers/net/veth.ko:
+kernel/drivers/net/can/dev/can-dev.ko:
+kernel/drivers/net/can/spi/mcp251xfd/mcp251xfd.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/spi/hi311x.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/spi/mcp251x.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/usb_8dev.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/ems_usb.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/esd_usb.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/etas_es58x/etas_es58x.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/f81604.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/gs_usb.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/kvaser_usb/kvaser_usb.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/mcba_usb.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/peak_usb/peak_usb.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/usb/ucan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/softing/softing.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/vcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/vxcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/slcan/slcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/can327.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/cc770/cc770.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/c_can/c_can.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/ctucanfd/ctucanfd.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/ctucanfd/ctucanfd_platform.ko: kernel/drivers/net/can/ctucanfd/ctucanfd.ko kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/dummy_can.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/flexcan/flexcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/grcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/ifi_canfd/ifi_canfd.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/m_can/m_can.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/m_can/m_can_platform.ko: kernel/drivers/net/can/m_can/m_can.ko kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/m_can/tcan4x5x.ko: kernel/drivers/net/can/m_can/m_can.ko kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/sja1000/sja1000.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/ppp/ppp_generic.ko: kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/ppp_async.ko: kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko kernel/lib/crc/crc-ccitt.ko
+kernel/drivers/net/ppp/ppp_synctty.ko: kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/pppox.ko: kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/pppoe.ko: kernel/drivers/net/ppp/pppox.ko kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/slip/slip.ko:
+kernel/drivers/net/slip/slhc.ko:
+kernel/drivers/net/usb/catc.ko:
+kernel/drivers/net/usb/kaweth.ko:
+kernel/drivers/net/usb/pegasus.ko:
+kernel/drivers/net/usb/rtl8150.ko:
+kernel/drivers/net/usb/r8152.ko:
+kernel/drivers/net/usb/lan78xx.ko:
+kernel/drivers/net/usb/asix.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/ax88179_178a.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_ether.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/dm9601.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/sr9700.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/sr9800.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/smsc75xx.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/smsc95xx.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/gl620a.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/net1080.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/plusb.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/rndis_host.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_subset.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/zaurus.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/mcs7830.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/usbnet.ko:
+kernel/drivers/net/usb/int51x1.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/kalmia.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/ipheth.ko:
+kernel/drivers/net/usb/sierra_net.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cx82310_eth.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_ncm.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/huawei_cdc_ncm.ko: kernel/drivers/net/usb/cdc_ncm.ko kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/lg-vl600.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/qmi_wwan.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/cdc_mbim.ko: kernel/drivers/net/usb/cdc_ncm.ko kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/ch9200.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/aqc111.ko: kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/usb/r8153_ecm.ko: kernel/drivers/net/usb/r8152.ko kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko
+kernel/drivers/net/net_failover.ko:
+kernel/drivers/cdrom/cdrom.ko:
+kernel/drivers/usb/common/usb-otg-fsm.ko:
+kernel/drivers/usb/class/usblp.ko:
+kernel/drivers/usb/storage/uas.ko:
+kernel/drivers/usb/storage/ums-alauda.ko:
+kernel/drivers/usb/storage/ums-cypress.ko:
+kernel/drivers/usb/storage/ums-datafab.ko:
+kernel/drivers/usb/storage/ums-eneub6250.ko:
+kernel/drivers/usb/storage/ums-freecom.ko:
+kernel/drivers/usb/storage/ums-isd200.ko:
+kernel/drivers/usb/storage/ums-jumpshot.ko:
+kernel/drivers/usb/storage/ums-karma.ko:
+kernel/drivers/usb/storage/ums-onetouch.ko:
+kernel/drivers/usb/storage/ums-realtek.ko:
+kernel/drivers/usb/storage/ums-sddr09.ko:
+kernel/drivers/usb/storage/ums-sddr55.ko:
+kernel/drivers/usb/storage/ums-usbat.ko:
+kernel/drivers/usb/misc/adutux.ko:
+kernel/drivers/usb/misc/appledisplay.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/usb/misc/cypress_cy7c63.ko:
+kernel/drivers/usb/misc/cytherm.ko:
+kernel/drivers/usb/misc/emi26.ko:
+kernel/drivers/usb/misc/emi62.ko:
+kernel/drivers/usb/misc/ezusb.ko:
+kernel/drivers/usb/misc/apple-mfi-fastcharge.ko:
+kernel/drivers/usb/misc/idmouse.ko:
+kernel/drivers/usb/misc/iowarrior.ko:
+kernel/drivers/usb/misc/isight_firmware.ko:
+kernel/drivers/usb/misc/usblcd.ko:
+kernel/drivers/usb/misc/ldusb.ko:
+kernel/drivers/usb/misc/legousbtower.ko:
+kernel/drivers/usb/misc/usbtest.ko:
+kernel/drivers/usb/misc/ehset.ko:
+kernel/drivers/usb/misc/trancevibrator.ko:
+kernel/drivers/usb/misc/usbsevseg.ko:
+kernel/drivers/usb/misc/yurex.ko:
+kernel/drivers/usb/misc/usb251xb.ko:
+kernel/drivers/usb/misc/usb3503.ko:
+kernel/drivers/usb/misc/usb4604.ko:
+kernel/drivers/usb/misc/chaoskey.ko:
+kernel/drivers/usb/misc/sisusbvga/sisusbvga.ko:
+kernel/drivers/usb/gadget/function/usb_f_uvc.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/uvc.ko kernel/drivers/media/common/videobuf2/videobuf2-dma-sg.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/usb/mon/usbmon.ko:
+kernel/drivers/usb/image/mdc800.ko:
+kernel/drivers/usb/image/microtek.ko:
+kernel/drivers/usb/serial/usbserial.ko:
+kernel/drivers/usb/serial/aircable.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ark3116.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/belkin_sa.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ch341.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/cp210x.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/cyberjack.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/cypress_m8.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/digi_acceleport.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/io_edgeport.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/io_ti.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/empeg.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/f81232.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/f81534.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ftdi_sio.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/garmin_gps.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ipaq.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ipw.ko: kernel/drivers/usb/serial/usb_wwan.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ir-usb.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/iuu_phoenix.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/keyspan.ko: kernel/drivers/usb/misc/ezusb.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/keyspan_pda.ko: kernel/drivers/usb/misc/ezusb.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/kl5kusb105.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/kobil_sct.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mct_u232.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/metro-usb.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mos7720.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mos7840.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/mxuport.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/navman.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/omninet.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/opticon.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/option.ko: kernel/drivers/usb/serial/usb_wwan.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/oti6858.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/pl2303.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/qcaux.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/qcserial.ko: kernel/drivers/usb/serial/usb_wwan.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/quatech2.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/safe_serial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/sierra.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/usb-serial-simple.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/spcp8x5.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ssu100.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/symbolserial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/usb_wwan.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/ti_usb_3410_5052.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/upd78f0730.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/visor.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/wishbone-serial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/whiteheat.ko: kernel/drivers/usb/misc/ezusb.ko kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/xr_serial.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/serial/xsens_mt.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/usb/usbip/usbip-core.ko:
+kernel/drivers/usb/usbip/vhci-hcd.ko: kernel/drivers/usb/usbip/usbip-core.ko
+kernel/drivers/usb/usbip/usbip-host.ko: kernel/drivers/usb/usbip/usbip-core.ko
+kernel/drivers/usb/usbip/usbip-vudc.ko: kernel/drivers/usb/usbip/usbip-core.ko
+kernel/drivers/input/serio/serport.ko:
+kernel/drivers/input/serio/ps2mult.ko:
+kernel/drivers/input/serio/serio_raw.ko:
+kernel/drivers/input/serio/altera_ps2.ko:
+kernel/drivers/input/serio/arc_ps2.ko:
+kernel/drivers/input/serio/apbps2.ko:
+kernel/drivers/input/serio/ps2-gpio.ko:
+kernel/drivers/input/serio/userio.ko:
+kernel/drivers/input/keyboard/adp5588-keys.ko:
+kernel/drivers/input/keyboard/atkbd.ko: kernel/drivers/input/vivaldi-fmap.ko
+kernel/drivers/input/keyboard/bcm-keypad.ko:
+kernel/drivers/input/keyboard/cap11xx.ko:
+kernel/drivers/input/keyboard/cypress-sf.ko:
+kernel/drivers/input/keyboard/dlink-dir685-touchkeys.ko:
+kernel/drivers/input/keyboard/gpio_keys.ko:
+kernel/drivers/input/keyboard/gpio_keys_polled.ko:
+kernel/drivers/input/keyboard/tca8418_keypad.ko:
+kernel/drivers/input/keyboard/lkkbd.ko:
+kernel/drivers/input/keyboard/lm8323.ko:
+kernel/drivers/input/keyboard/lm8333.ko:
+kernel/drivers/input/keyboard/matrix_keypad.ko:
+kernel/drivers/input/keyboard/max7359_keypad.ko:
+kernel/drivers/input/keyboard/mpr121_touchkey.ko:
+kernel/drivers/input/keyboard/newtonkbd.ko:
+kernel/drivers/input/keyboard/omap4-keypad.ko:
+kernel/drivers/input/keyboard/opencores-kbd.ko:
+kernel/drivers/input/keyboard/pinephone-keyboard.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/input/keyboard/qt1050.ko:
+kernel/drivers/input/keyboard/qt1070.ko:
+kernel/drivers/input/keyboard/qt2160.ko:
+kernel/drivers/input/keyboard/samsung-keypad.ko:
+kernel/drivers/input/keyboard/stowaway.ko:
+kernel/drivers/input/keyboard/sunkbd.ko:
+kernel/drivers/input/keyboard/tm2-touchkey.ko:
+kernel/drivers/input/keyboard/xtkbd.ko:
+kernel/drivers/input/mouse/appletouch.ko:
+kernel/drivers/input/mouse/bcm5974.ko:
+kernel/drivers/input/mouse/cyapatp.ko:
+kernel/drivers/input/mouse/elan_i2c.ko:
+kernel/drivers/input/mouse/gpio_mouse.ko:
+kernel/drivers/input/mouse/psmouse.ko:
+kernel/drivers/input/mouse/sermouse.ko:
+kernel/drivers/input/mouse/synaptics_i2c.ko:
+kernel/drivers/input/mouse/synaptics_usb.ko:
+kernel/drivers/input/mouse/vsxxxaa.ko:
+kernel/drivers/input/joystick/a3d.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/adi.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/as5011.ko:
+kernel/drivers/input/joystick/analog.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/cobra.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/fsia6b.ko:
+kernel/drivers/input/joystick/gf2k.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/grip.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/grip_mp.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/guillemot.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/iforce/iforce.ko:
+kernel/drivers/input/joystick/iforce/iforce-serio.ko: kernel/drivers/input/joystick/iforce/iforce.ko
+kernel/drivers/input/joystick/iforce/iforce-usb.ko: kernel/drivers/input/joystick/iforce/iforce.ko
+kernel/drivers/input/joystick/interact.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/joydump.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/magellan.ko:
+kernel/drivers/input/joystick/psxpad-spi.ko:
+kernel/drivers/input/joystick/pxrc.ko:
+kernel/drivers/input/joystick/qwiic-joystick.ko:
+kernel/drivers/input/joystick/adafruit-seesaw.ko: kernel/drivers/input/sparse-keymap.ko
+kernel/drivers/input/joystick/sensehat-joystick.ko:
+kernel/drivers/input/joystick/sidewinder.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/spaceball.ko:
+kernel/drivers/input/joystick/spaceorb.ko:
+kernel/drivers/input/joystick/stinger.ko:
+kernel/drivers/input/joystick/tmdc.ko: kernel/drivers/input/gameport/gameport.ko
+kernel/drivers/input/joystick/twidjoy.ko:
+kernel/drivers/input/joystick/warrior.ko:
+kernel/drivers/input/joystick/xpad.ko:
+kernel/drivers/input/joystick/zhenhua.ko:
+kernel/drivers/input/tablet/acecad.ko:
+kernel/drivers/input/tablet/aiptek.ko:
+kernel/drivers/input/tablet/hanwang.ko:
+kernel/drivers/input/tablet/kbtab.ko:
+kernel/drivers/input/tablet/pegasus_notetaker.ko:
+kernel/drivers/input/tablet/wacom_serial4.ko:
+kernel/drivers/input/touchscreen/ad7877.ko:
+kernel/drivers/input/touchscreen/ad7879.ko:
+kernel/drivers/input/touchscreen/ad7879-i2c.ko: kernel/drivers/input/touchscreen/ad7879.ko
+kernel/drivers/input/touchscreen/ad7879-spi.ko: kernel/drivers/input/touchscreen/ad7879.ko
+kernel/drivers/input/touchscreen/ads7846.ko: kernel/drivers/hwmon/hwmon.ko
+kernel/drivers/input/touchscreen/ar1021_i2c.ko:
+kernel/drivers/input/touchscreen/atmel_mxt_ts.ko:
+kernel/drivers/input/touchscreen/auo-pixcir-ts.ko:
+kernel/drivers/input/touchscreen/bu21013_ts.ko:
+kernel/drivers/input/touchscreen/bu21029_ts.ko:
+kernel/drivers/input/touchscreen/chipone_icn8318.ko:
+kernel/drivers/input/touchscreen/cy8ctma140.ko:
+kernel/drivers/input/touchscreen/cy8ctmg110_ts.ko:
+kernel/drivers/input/touchscreen/cyttsp_core.ko:
+kernel/drivers/input/touchscreen/cyttsp_i2c.ko: kernel/drivers/input/touchscreen/cyttsp_core.ko
+kernel/drivers/input/touchscreen/cyttsp_spi.ko: kernel/drivers/input/touchscreen/cyttsp_core.ko
+kernel/drivers/input/touchscreen/cyttsp5.ko:
+kernel/drivers/input/touchscreen/dynapro.ko:
+kernel/drivers/input/touchscreen/edt-ft5x06.ko:
+kernel/drivers/input/touchscreen/hampshire.ko:
+kernel/drivers/input/touchscreen/hycon-hy46xx.ko:
+kernel/drivers/input/touchscreen/gunze.ko:
+kernel/drivers/input/touchscreen/eeti_ts.ko:
+kernel/drivers/input/touchscreen/ektf2127.ko:
+kernel/drivers/input/touchscreen/elants_i2c.ko:
+kernel/drivers/input/touchscreen/elo.ko:
+kernel/drivers/input/touchscreen/egalax_ts.ko:
+kernel/drivers/input/touchscreen/egalax_ts_serial.ko:
+kernel/drivers/input/touchscreen/exc3000.ko:
+kernel/drivers/input/touchscreen/fujitsu_ts.ko:
+kernel/drivers/input/touchscreen/goodix_ts.ko:
+kernel/drivers/input/touchscreen/goodix_berlin_core.ko:
+kernel/drivers/input/touchscreen/goodix_berlin_i2c.ko: kernel/drivers/input/touchscreen/goodix_berlin_core.ko
+kernel/drivers/input/touchscreen/goodix_berlin_spi.ko: kernel/drivers/input/touchscreen/goodix_berlin_core.ko
+kernel/drivers/input/touchscreen/hideep.ko:
+kernel/drivers/input/touchscreen/himax_hx852x.ko:
+kernel/drivers/input/touchscreen/hynitron_cstxxx.ko:
+kernel/drivers/input/touchscreen/hynitron-cst816x.ko:
+kernel/drivers/input/touchscreen/ili210x.ko: kernel/lib/crc/crc-ccitt.ko
+kernel/drivers/input/touchscreen/ilitek_ts_i2c.ko:
+kernel/drivers/input/touchscreen/imagis.ko:
+kernel/drivers/input/touchscreen/imx6ul_tsc.ko:
+kernel/drivers/input/touchscreen/inexio.ko:
+kernel/drivers/input/touchscreen/max11801_ts.ko:
+kernel/drivers/input/touchscreen/melfas_mip4.ko:
+kernel/drivers/input/touchscreen/mms114.ko:
+kernel/drivers/input/touchscreen/msg2638.ko:
+kernel/drivers/input/touchscreen/mtouch.ko:
+kernel/drivers/input/touchscreen/novatek-nvt-ts.ko:
+kernel/drivers/input/touchscreen/usbtouchscreen.ko:
+kernel/drivers/input/touchscreen/penmount.ko:
+kernel/drivers/input/touchscreen/pixcir_i2c_ts.ko:
+kernel/drivers/input/touchscreen/raydium_i2c_ts.ko:
+kernel/drivers/input/touchscreen/s6sy761.ko:
+kernel/drivers/input/touchscreen/silead.ko:
+kernel/drivers/input/touchscreen/sis_i2c.ko:
+kernel/drivers/input/touchscreen/st1232.ko:
+kernel/drivers/input/touchscreen/surface3_spi.ko:
+kernel/drivers/input/touchscreen/touchit213.ko:
+kernel/drivers/input/touchscreen/touchright.ko:
+kernel/drivers/input/touchscreen/touchwin.ko:
+kernel/drivers/input/touchscreen/tsc40.ko:
+kernel/drivers/input/touchscreen/tsc200x-core.ko:
+kernel/drivers/input/touchscreen/tsc2004.ko: kernel/drivers/input/touchscreen/tsc200x-core.ko
+kernel/drivers/input/touchscreen/tsc2005.ko: kernel/drivers/input/touchscreen/tsc200x-core.ko
+kernel/drivers/input/touchscreen/tsc2007.ko:
+kernel/drivers/input/touchscreen/wacom_w8001.ko:
+kernel/drivers/input/touchscreen/wacom_i2c.ko:
+kernel/drivers/input/touchscreen/wdt87xx_i2c.ko:
+kernel/drivers/input/touchscreen/sx8654.ko:
+kernel/drivers/input/touchscreen/tps6507x-ts.ko:
+kernel/drivers/input/touchscreen/zet6223.ko:
+kernel/drivers/input/touchscreen/zforce_ts.ko:
+kernel/drivers/input/touchscreen/rohm_bu21023.ko:
+kernel/drivers/input/touchscreen/iqs5xx.ko:
+kernel/drivers/input/touchscreen/iqs7211.ko:
+kernel/drivers/input/touchscreen/zinitix.ko:
+kernel/drivers/input/touchscreen/himax_hx83112b.ko:
+kernel/drivers/input/misc/ad714x.ko:
+kernel/drivers/input/misc/ad714x-i2c.ko: kernel/drivers/input/misc/ad714x.ko
+kernel/drivers/input/misc/ad714x-spi.ko: kernel/drivers/input/misc/ad714x.ko
+kernel/drivers/input/misc/adxl34x.ko:
+kernel/drivers/input/misc/adxl34x-i2c.ko: kernel/drivers/input/misc/adxl34x.ko
+kernel/drivers/input/misc/adxl34x-spi.ko: kernel/drivers/input/misc/adxl34x.ko
+kernel/drivers/input/misc/ati_remote2.ko:
+kernel/drivers/input/misc/atmel_captouch.ko:
+kernel/drivers/input/misc/aw86927.ko:
+kernel/drivers/input/misc/bma150.ko:
+kernel/drivers/input/misc/cm109.ko:
+kernel/drivers/input/misc/cma3000_d0x.ko:
+kernel/drivers/input/misc/cma3000_d0x_i2c.ko: kernel/drivers/input/misc/cma3000_d0x.ko
+kernel/drivers/input/misc/da7280.ko:
+kernel/drivers/input/misc/e3x0-button.ko:
+kernel/drivers/input/misc/drv260x.ko:
+kernel/drivers/input/misc/drv2665.ko:
+kernel/drivers/input/misc/drv2667.ko:
+kernel/drivers/input/misc/gpio-beeper.ko:
+kernel/drivers/input/misc/gpio_decoder.ko:
+kernel/drivers/input/misc/gpio-vibra.ko:
+kernel/drivers/input/misc/iqs269a.ko:
+kernel/drivers/input/misc/iqs626a.ko:
+kernel/drivers/input/misc/iqs7222.ko:
+kernel/drivers/input/misc/keyspan_remote.ko:
+kernel/drivers/input/misc/kxtj9.ko:
+kernel/drivers/input/misc/mma8450.ko:
+kernel/drivers/input/misc/pcf8574_keypad.ko:
+kernel/drivers/input/misc/powermate.ko:
+kernel/drivers/input/misc/pwm-beeper.ko:
+kernel/drivers/input/misc/pwm-vibra.ko:
+kernel/drivers/input/misc/regulator-haptic.ko:
+kernel/drivers/input/misc/rotary_encoder.ko:
+kernel/drivers/input/misc/uinput.ko:
+kernel/drivers/input/misc/yealink.ko:
+kernel/drivers/input/sparse-keymap.ko:
+kernel/drivers/input/vivaldi-fmap.ko:
+kernel/drivers/input/input-leds.ko:
+kernel/drivers/input/mousedev.ko:
+kernel/drivers/input/joydev.ko:
+kernel/drivers/input/evdev.ko:
+kernel/drivers/i2c/algos/i2c-algo-bit.ko:
+kernel/drivers/i2c/busses/i2c-gpio.ko: kernel/drivers/i2c/algos/i2c-algo-bit.ko
+kernel/drivers/i2c/busses/i2c-diolan-u2c.ko:
+kernel/drivers/i2c/busses/i2c-cp2615.ko:
+kernel/drivers/i2c/busses/i2c-robotfuzz-osif.ko:
+kernel/drivers/i2c/busses/i2c-taos-evm.ko:
+kernel/drivers/i2c/busses/i2c-tiny-usb.ko:
+kernel/drivers/i2c/muxes/i2c-mux-ltc4306.ko:
+kernel/drivers/i2c/muxes/i2c-mux-mlxcpld.ko:
+kernel/drivers/i2c/muxes/i2c-mux-pca9541.ko:
+kernel/drivers/i2c/muxes/i2c-mux-pca954x.ko:
+kernel/drivers/i2c/i2c-atr.ko:
+kernel/drivers/i2c/i2c-stub.ko:
+kernel/drivers/i2c/i2c-slave-eeprom.ko:
+kernel/drivers/i2c/i2c-slave-testunit.ko:
+kernel/drivers/media/i2c/ir-kbd-i2c.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/i2c/msp3400.ko: kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/i2c/saa7115.ko: kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/i2c/tvp5150.ko: kernel/drivers/media/v4l2-core/v4l2-fwnode.ko kernel/drivers/media/v4l2-core/v4l2-async.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/tuners/mc44s803.ko:
+kernel/drivers/media/tuners/msi001.ko: kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/tuners/mt20xx.ko:
+kernel/drivers/media/tuners/tuner-simple.ko: kernel/drivers/media/tuners/tuner-types.ko
+kernel/drivers/media/tuners/tuner-types.ko:
+kernel/drivers/media/tuners/tda18271.ko:
+kernel/drivers/media/tuners/tda827x.ko:
+kernel/drivers/media/tuners/tda8290.ko: kernel/drivers/media/tuners/tda827x.ko kernel/drivers/media/tuners/tda18271.ko
+kernel/drivers/media/tuners/tda9887.ko:
+kernel/drivers/media/tuners/xc2028.ko:
+kernel/drivers/media/tuners/xc4000.ko:
+kernel/drivers/media/tuners/xc5000.ko:
+kernel/drivers/media/rc/keymaps/rc-adstech-dvb-t-pci.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-alink-dtu-m.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-anysee.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-apac-viewcomp.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-astrometa-t2hybrid.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-asus-pc39.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-asus-ps3-100.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-ati-tv-wonder-hd-600.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-ati-x10.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia-a16d.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia-cardbus.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia-dvbt.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia-m135a.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia-m733a-rm-k6.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avermedia-rm-ks.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-avertv-303.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-azurewave-ad-tu700.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-beelink-gs1.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-beelink-mxiii.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-behold-columbus.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-behold.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-budget-ci-old.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-cinergy-1400.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-cinergy.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-ct-90405.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-d680-dmb.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-delock-61959.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dib0700-nec.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dib0700-rc5.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-digitalnow-tinytwin.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-digittrade.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dm1105-nec.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dntv-live-dvb-t.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dntv-live-dvbt-pro.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dreambox.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dtt200u.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dvbsky.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dvico-mce.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-dvico-portable.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-em-terratec.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-encore-enltv2.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-encore-enltv-fm53.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-encore-enltv.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-evga-indtube.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-eztv.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-flydvb.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-flyvideo.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-fusionhdtv-mce.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-gadmei-rm008z.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-geekbox.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-genius-tvgo-a11mce.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-gotview7135.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-hauppauge.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-hisi-poplar.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-hisi-tv-demo.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-imon-mce.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-imon-pad.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-imon-rsc.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-iodata-bctv7e.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-it913x-v1.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-it913x-v2.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-kaiomy.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-khadas.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-khamsin.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-kworld-315u.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-kworld-pc150u.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-kworld-plus-tv-analog.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-leadtek-y04g0051.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-lme2510.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-manli.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-mecool-kiii-pro.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-mecool-kii-pro.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-medion-x10-digitainer.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-medion-x10.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-medion-x10-or2x.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-minix-neo.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-msi-digivox-iii.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-msi-digivox-ii.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-msi-tvanywhere.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-msi-tvanywhere-plus.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-mygica-utv3.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-nebula.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-nec-terratec-cinergy-xs.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-norwood.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-npgtech.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-odroid.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pctv-sedna.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pine64.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pinnacle-color.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pinnacle-grey.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pinnacle-pctv-hd.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pixelview-002t.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pixelview-mk12.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pixelview-new.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pixelview.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-powercolor-real-angel.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-proteus-2309.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-purpletv.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-pv951.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-rc6-mce.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-real-audio-220-32-keys.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-reddo.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-siemens-gigaset-rc20.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-snapstream-firefly.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-streamzap.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-su3000.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-tanix-tx3mini.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-tanix-tx5max.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-tbs-nec.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-technisat-ts35.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-technisat-usb2.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-terratec-cinergy-c-pci.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-terratec-cinergy-s2-hd.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-terratec-cinergy-xs.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-terratec-slim-2.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-terratec-slim.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-tevii-nec.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-tivo.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-total-media-in-hand-02.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-total-media-in-hand.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-trekstor.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-tt-1500.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-twinhan1027.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-twinhan-dtv-cab-ci.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-vega-s9x.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-videomate-m1f.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-videomate-s350.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-videomate-tv-pvr.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-videostrong-kii-pro.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-wetek-hub.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-wetek-play2.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-winfast.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-winfast-usbii-deluxe.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-x96max.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-xbox-360.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-xbox-dvd.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/keymaps/rc-zx-irdec.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/rc-core.ko:
+kernel/drivers/media/rc/ir-imon-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-jvc-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-mce_kbd-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-nec-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-rc5-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-rc6-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-rcmm-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-sanyo-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-sharp-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-sony-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-xmp-decoder.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/gpio-ir-recv.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/gpio-ir-tx.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-hix5hd2.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/igorplugusb.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/iguanair.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/imon.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/imon_raw.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/mceusb.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/pwm-ir-tx.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/redrat3.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/serial_ir.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir-spi.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/streamzap.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ir_toy.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ttusbir.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/ati_remote.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/rc-loopback.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/rc/xbox_remote.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/media/common/videobuf2/videobuf2-common.ko: kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/common/videobuf2/videobuf2-dma-contig.ko: kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/common/videobuf2/videobuf2-dma-sg.ko: kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/common/videobuf2/videobuf2-memops.ko: kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko: kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko: kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/common/uvc.ko:
+kernel/drivers/media/common/tveeprom.ko:
+kernel/drivers/media/platform/m2m-deinterlace.ko: kernel/drivers/media/common/videobuf2/videobuf2-dma-contig.ko kernel/drivers/media/v4l2-core/v4l2-mem2mem.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/s2255/s2255drv.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/airspy/airspy.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_main.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_benq.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_conex.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_cpia1.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_dtcs033.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_etoms.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_finepix.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_jeilinj.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_jl2005bcd.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_kinect.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_konica.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_mars.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_mr97310a.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_nw80x.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_ov519.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_ov534.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_ov534_9.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_pac207.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_pac7302.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_pac7311.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_se401.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sn9c2028.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sn9c20x.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sonixb.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sonixj.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca500.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca501.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca505.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca506.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca508.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca561.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_spca1528.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sq905.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sq905c.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sq930x.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_sunplus.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_stk014.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_stk1135.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_stv0680.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_t613.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_topro.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_touptek.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_tv8532.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_vc032x.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_vicam.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_xirlink_cit.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gspca_zc3xx.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/m5602/gspca_m5602.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/stv06xx/gspca_stv06xx.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/gspca/gl860/gspca_gl860.ko: kernel/drivers/media/usb/gspca/gspca_main.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/hackrf/hackrf.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/msi2500/msi2500.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/pwc/pwc.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/uvc/uvcvideo.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/uvc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/em28xx/em28xx.ko: kernel/drivers/media/common/tveeprom.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/em28xx/em28xx-v4l.ko: kernel/drivers/media/usb/em28xx/em28xx.ko kernel/drivers/media/common/tveeprom.ko kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/em28xx/em28xx-alsa.ko: kernel/drivers/media/usb/em28xx/em28xx.ko kernel/drivers/media/common/tveeprom.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/em28xx/em28xx-rc.ko: kernel/drivers/media/usb/em28xx/em28xx.ko kernel/drivers/media/common/tveeprom.ko kernel/drivers/media/rc/rc-core.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/usb/usbtv/usbtv.ko: kernel/drivers/media/common/videobuf2/videobuf2-vmalloc.ko kernel/drivers/media/common/videobuf2/videobuf2-memops.ko kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/mc/mc.ko:
+kernel/drivers/media/v4l2-core/v4l2-async.ko: kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/v4l2-core/v4l2-fwnode.ko: kernel/drivers/media/v4l2-core/v4l2-async.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/v4l2-core/v4l2-mem2mem.ko: kernel/drivers/media/common/videobuf2/videobuf2-v4l2.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/common/videobuf2/videobuf2-common.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/v4l2-core/tuner.ko: kernel/drivers/media/tuners/xc4000.ko kernel/drivers/media/tuners/mt20xx.ko kernel/drivers/media/tuners/tuner-simple.ko kernel/drivers/media/tuners/tuner-types.ko kernel/drivers/media/tuners/tda9887.ko kernel/drivers/media/tuners/xc5000.ko kernel/drivers/media/tuners/xc2028.ko kernel/drivers/media/tuners/tda8290.ko kernel/drivers/media/tuners/tda827x.ko kernel/drivers/media/tuners/tda18271.ko kernel/drivers/media/v4l2-core/videodev.ko kernel/drivers/media/mc/mc.ko
+kernel/drivers/media/v4l2-core/v4l2-dv-timings.ko:
+kernel/drivers/media/v4l2-core/videodev.ko: kernel/drivers/media/mc/mc.ko
+kernel/drivers/power/sequencing/pwrseq-core.ko:
+kernel/drivers/thermal/thermal_mmio.ko:
+kernel/drivers/thermal/thermal-generic-adc.ko:
+kernel/drivers/md/raid0.ko: kernel/drivers/md/md-mod.ko
+kernel/drivers/md/raid1.ko: kernel/drivers/md/md-mod.ko
+kernel/drivers/md/raid10.ko: kernel/drivers/md/md-mod.ko
+kernel/drivers/md/raid456.ko: kernel/crypto/async_tx/async_raid6_recov.ko kernel/crypto/async_tx/async_memcpy.ko kernel/crypto/async_tx/async_pq.ko kernel/crypto/async_tx/async_xor.ko kernel/crypto/async_tx/async_tx.ko kernel/drivers/md/md-mod.ko kernel/crypto/xor.ko kernel/lib/raid6/raid6_pq.ko
+kernel/drivers/md/md-mod.ko:
+kernel/drivers/md/dm-mod.ko:
+kernel/drivers/md/dm-unstripe.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-bufio.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-bio-prison.ko:
+kernel/drivers/md/dm-crypt.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-delay.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-multipath.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-round-robin.ko: kernel/drivers/md/dm-multipath.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-snapshot.ko: kernel/drivers/md/dm-bufio.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/persistent-data/dm-persistent-data.ko: kernel/drivers/md/dm-bufio.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-mirror.ko: kernel/drivers/md/dm-region-hash.ko kernel/drivers/md/dm-log.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-log.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-region-hash.ko: kernel/drivers/md/dm-log.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-zero.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-raid.ko: kernel/drivers/md/raid456.ko kernel/crypto/async_tx/async_raid6_recov.ko kernel/crypto/async_tx/async_memcpy.ko kernel/crypto/async_tx/async_pq.ko kernel/crypto/async_tx/async_xor.ko kernel/crypto/async_tx/async_tx.ko kernel/drivers/md/dm-mod.ko kernel/drivers/md/md-mod.ko kernel/crypto/xor.ko kernel/lib/raid6/raid6_pq.ko
+kernel/drivers/md/dm-thin-pool.ko: kernel/drivers/md/persistent-data/dm-persistent-data.ko kernel/drivers/md/dm-bio-prison.ko kernel/drivers/md/dm-bufio.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-verity.ko: kernel/drivers/md/dm-bufio.ko kernel/drivers/md/dm-mod.ko
+kernel/drivers/md/dm-writecache.ko: kernel/drivers/md/dm-mod.ko
+kernel/drivers/mmc/core/sdio_uart.ko:
+kernel/drivers/firmware/cirrus/cs_dsp.ko:
+kernel/drivers/hid/uhid.ko:
+kernel/drivers/hid/hid-alps.ko:
+kernel/drivers/hid/hid-creative-sb0540.ko:
+kernel/drivers/hid/hid-bigbenff.ko:
+kernel/drivers/hid/hid-cherry.ko:
+kernel/drivers/hid/hid-chicony.ko:
+kernel/drivers/hid/hid-cmedia.ko:
+kernel/drivers/hid/hid-corsair.ko:
+kernel/drivers/hid/hid-corsair-void.ko:
+kernel/drivers/hid/hid-cougar.ko:
+kernel/drivers/hid/hid-cypress.ko:
+kernel/drivers/hid/hid-elan.ko:
+kernel/drivers/hid/hid-elecom.ko:
+kernel/drivers/hid/hid-elo.ko:
+kernel/drivers/hid/hid-ezkey.ko:
+kernel/drivers/hid/hid-glorious.ko:
+kernel/drivers/hid/hid-vivaldi-common.ko: kernel/drivers/input/vivaldi-fmap.ko
+kernel/drivers/hid/hid-google-stadiaff.ko:
+kernel/drivers/hid/hid-vivaldi.ko: kernel/drivers/hid/hid-vivaldi-common.ko kernel/drivers/input/vivaldi-fmap.ko
+kernel/drivers/hid/hid-icade.ko:
+kernel/drivers/hid/hid-ite.ko:
+kernel/drivers/hid/hid-jabra.ko:
+kernel/drivers/hid/hid-kensington.ko:
+kernel/drivers/hid/hid-keytouch.ko:
+kernel/drivers/hid/hid-macally.ko:
+kernel/drivers/hid/hid-magicmouse.ko:
+kernel/drivers/hid/hid-mf.ko:
+kernel/drivers/hid/hid-multitouch.ko:
+kernel/drivers/hid/hid-nintendo.ko:
+kernel/drivers/hid/hid-prodikeys.ko:
+kernel/drivers/hid/hid-picolcd.ko: kernel/drivers/media/rc/rc-core.ko
+kernel/drivers/hid/hid-plantronics.ko:
+kernel/drivers/hid/hid-primax.ko:
+kernel/drivers/hid/hid-pxrc.ko:
+kernel/drivers/hid/hid-rapoo.ko:
+kernel/drivers/hid/hid-razer.ko:
+kernel/drivers/hid/hid-retrode.ko:
+kernel/drivers/hid/hid-saitek.ko:
+kernel/drivers/hid/hid-samsung.ko:
+kernel/drivers/hid/hid-sigmamicro.ko:
+kernel/drivers/hid/hid-sjoy.ko:
+kernel/drivers/hid/hid-sony.ko:
+kernel/drivers/hid/hid-speedlink.ko:
+kernel/drivers/hid/hid-steelseries.ko:
+kernel/drivers/hid/hid-sunplus.ko:
+kernel/drivers/hid/hid-tmff.ko:
+kernel/drivers/hid/hid-thrustmaster.ko:
+kernel/drivers/hid/hid-topre.ko:
+kernel/drivers/hid/hid-udraw-ps3.ko:
+kernel/drivers/hid/hid-zpff.ko:
+kernel/drivers/hid/wacom.ko:
+kernel/drivers/hid/hid-wiimote.ko:
+kernel/drivers/hid/hid-winwing.ko:
+kernel/drivers/hid/hid-sensor-hub.ko:
+kernel/drivers/hid/hid-sensor-custom.ko: kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/staging/iio/accel/adis16203.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/staging/iio/adc/ad7816.ko:
+kernel/drivers/staging/iio/addac/adt7316.ko:
+kernel/drivers/staging/iio/addac/adt7316-spi.ko: kernel/drivers/staging/iio/addac/adt7316.ko
+kernel/drivers/staging/iio/addac/adt7316-i2c.ko: kernel/drivers/staging/iio/addac/adt7316.ko
+kernel/drivers/staging/iio/frequency/ad9832.ko:
+kernel/drivers/staging/iio/frequency/ad9834.ko:
+kernel/drivers/staging/iio/impedance-analyzer/ad5933.ko:
+kernel/drivers/staging/fbtft/fbtft.ko: kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_agm1264k-fl.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_bd663474.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_hx8340bn.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_hx8347d.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_hx8353d.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_hx8357d.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9163.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9320.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9325.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9340.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9341.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9481.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ili9486.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_pcd8544.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ra8875.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_s6d02a1.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_s6d1121.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_seps525.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_sh1106.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ssd1289.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ssd1305.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ssd1306.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ssd1325.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ssd1331.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_ssd1351.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_st7735r.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_st7789v.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_tinylcd.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_tls8204.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_uc1611.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_uc1701.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/staging/fbtft/fb_upd161704.ko: kernel/drivers/staging/fbtft/fbtft.ko kernel/drivers/video/backlight/backlight.ko
+kernel/drivers/iio/accel/adis16201.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/accel/adis16209.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/accel/adxl313_core.ko:
+kernel/drivers/iio/accel/adxl313_i2c.ko: kernel/drivers/iio/accel/adxl313_core.ko
+kernel/drivers/iio/accel/adxl313_spi.ko: kernel/drivers/iio/accel/adxl313_core.ko
+kernel/drivers/iio/accel/adxl345_core.ko:
+kernel/drivers/iio/accel/adxl345_i2c.ko: kernel/drivers/iio/accel/adxl345_core.ko
+kernel/drivers/iio/accel/adxl345_spi.ko: kernel/drivers/iio/accel/adxl345_core.ko
+kernel/drivers/iio/accel/adxl355_core.ko:
+kernel/drivers/iio/accel/adxl355_i2c.ko: kernel/drivers/iio/accel/adxl355_core.ko
+kernel/drivers/iio/accel/adxl355_spi.ko: kernel/drivers/iio/accel/adxl355_core.ko
+kernel/drivers/iio/accel/adxl367.ko:
+kernel/drivers/iio/accel/adxl367_i2c.ko: kernel/drivers/iio/accel/adxl367.ko
+kernel/drivers/iio/accel/adxl367_spi.ko: kernel/drivers/iio/accel/adxl367.ko
+kernel/drivers/iio/accel/adxl372.ko:
+kernel/drivers/iio/accel/adxl372_i2c.ko: kernel/drivers/iio/accel/adxl372.ko
+kernel/drivers/iio/accel/adxl372_spi.ko: kernel/drivers/iio/accel/adxl372.ko
+kernel/drivers/iio/accel/adxl380.ko:
+kernel/drivers/iio/accel/adxl380_i2c.ko: kernel/drivers/iio/accel/adxl380.ko
+kernel/drivers/iio/accel/adxl380_spi.ko: kernel/drivers/iio/accel/adxl380.ko
+kernel/drivers/iio/accel/bma220_core.ko:
+kernel/drivers/iio/accel/bma220_i2c.ko: kernel/drivers/iio/accel/bma220_core.ko
+kernel/drivers/iio/accel/bma220_spi.ko: kernel/drivers/iio/accel/bma220_core.ko
+kernel/drivers/iio/accel/bma400_core.ko:
+kernel/drivers/iio/accel/bma400_i2c.ko: kernel/drivers/iio/accel/bma400_core.ko
+kernel/drivers/iio/accel/bma400_spi.ko: kernel/drivers/iio/accel/bma400_core.ko
+kernel/drivers/iio/accel/bmc150-accel-core.ko:
+kernel/drivers/iio/accel/bmc150-accel-i2c.ko: kernel/drivers/iio/accel/bmc150-accel-core.ko
+kernel/drivers/iio/accel/bmc150-accel-spi.ko: kernel/drivers/iio/accel/bmc150-accel-core.ko
+kernel/drivers/iio/accel/bmi088-accel-core.ko:
+kernel/drivers/iio/accel/bmi088-accel-i2c.ko: kernel/drivers/iio/accel/bmi088-accel-core.ko
+kernel/drivers/iio/accel/bmi088-accel-spi.ko: kernel/drivers/iio/accel/bmi088-accel-core.ko
+kernel/drivers/iio/accel/da280.ko:
+kernel/drivers/iio/accel/da311.ko:
+kernel/drivers/iio/accel/dmard06.ko:
+kernel/drivers/iio/accel/dmard09.ko:
+kernel/drivers/iio/accel/dmard10.ko:
+kernel/drivers/iio/accel/fxls8962af-core.ko:
+kernel/drivers/iio/accel/fxls8962af-i2c.ko: kernel/drivers/iio/accel/fxls8962af-core.ko
+kernel/drivers/iio/accel/fxls8962af-spi.ko: kernel/drivers/iio/accel/fxls8962af-core.ko
+kernel/drivers/iio/accel/hid-sensor-accel-3d.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/accel/kionix-kx022a.ko:
+kernel/drivers/iio/accel/kionix-kx022a-i2c.ko: kernel/drivers/iio/accel/kionix-kx022a.ko
+kernel/drivers/iio/accel/kionix-kx022a-spi.ko: kernel/drivers/iio/accel/kionix-kx022a.ko
+kernel/drivers/iio/accel/kxcjk-1013.ko:
+kernel/drivers/iio/accel/kxsd9.ko:
+kernel/drivers/iio/accel/kxsd9-spi.ko: kernel/drivers/iio/accel/kxsd9.ko
+kernel/drivers/iio/accel/kxsd9-i2c.ko: kernel/drivers/iio/accel/kxsd9.ko
+kernel/drivers/iio/accel/mc3230.ko:
+kernel/drivers/iio/accel/mma7455_core.ko:
+kernel/drivers/iio/accel/mma7455_i2c.ko: kernel/drivers/iio/accel/mma7455_core.ko
+kernel/drivers/iio/accel/mma7455_spi.ko: kernel/drivers/iio/accel/mma7455_core.ko
+kernel/drivers/iio/accel/mma7660.ko:
+kernel/drivers/iio/accel/mma8452.ko:
+kernel/drivers/iio/accel/mma9551_core.ko:
+kernel/drivers/iio/accel/mma9551.ko: kernel/drivers/iio/accel/mma9551_core.ko
+kernel/drivers/iio/accel/mma9553.ko: kernel/drivers/iio/accel/mma9551_core.ko
+kernel/drivers/iio/accel/msa311.ko:
+kernel/drivers/iio/accel/mxc4005.ko:
+kernel/drivers/iio/accel/mxc6255.ko:
+kernel/drivers/iio/accel/sca3000.ko:
+kernel/drivers/iio/accel/sca3300.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/accel/stk8312.ko:
+kernel/drivers/iio/accel/stk8ba50.ko:
+kernel/drivers/iio/accel/ssp_accel_sensor.ko: kernel/drivers/iio/common/ssp_sensors/ssp_iio.ko kernel/drivers/iio/common/ssp_sensors/sensorhub.ko
+kernel/drivers/iio/accel/st_accel.ko: kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/accel/st_accel_i2c.ko: kernel/drivers/iio/common/st_sensors/st_sensors_i2c.ko kernel/drivers/iio/accel/st_accel.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/accel/st_accel_spi.ko: kernel/drivers/iio/common/st_sensors/st_sensors_spi.ko kernel/drivers/iio/accel/st_accel.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/adc/industrialio-adc.ko:
+kernel/drivers/iio/adc/ad_sigma_delta.ko:
+kernel/drivers/iio/adc/ad4000.ko:
+kernel/drivers/iio/adc/ad4030.ko:
+kernel/drivers/iio/adc/ad4080.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/ad4130.ko:
+kernel/drivers/iio/adc/ad4134.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/adc/ad4170-4.ko:
+kernel/drivers/iio/adc/ad4695.ko:
+kernel/drivers/iio/adc/ad4851.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/ad7091r-base.ko:
+kernel/drivers/iio/adc/ad7091r5.ko: kernel/drivers/iio/adc/ad7091r-base.ko
+kernel/drivers/iio/adc/ad7091r8.ko: kernel/drivers/iio/adc/ad7091r-base.ko
+kernel/drivers/iio/adc/ad7124.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/ad7173.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko kernel/drivers/gpio/gpio-regmap.ko
+kernel/drivers/iio/adc/ad7191.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/ad7192.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/ad7266.ko:
+kernel/drivers/iio/adc/ad7280a.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/adc/ad7291.ko:
+kernel/drivers/iio/adc/ad7292.ko:
+kernel/drivers/iio/adc/ad7298.ko:
+kernel/drivers/iio/adc/ad7380.ko:
+kernel/drivers/iio/adc/ad7405.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/ad7476.ko:
+kernel/drivers/iio/adc/ad7606_par.ko: kernel/drivers/iio/adc/ad7606.ko kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/ad7606_spi.ko: kernel/drivers/iio/adc/ad7606.ko
+kernel/drivers/iio/adc/ad7606.ko:
+kernel/drivers/iio/adc/ad7625.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/ad7766.ko:
+kernel/drivers/iio/adc/ad7768-1.ko:
+kernel/drivers/iio/adc/ad7779.ko: kernel/drivers/iio/industrialio-backend.ko kernel/lib/crc/crc8.ko
+kernel/drivers/iio/adc/ad7780.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/ad7791.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/ad7793.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/ad7887.ko:
+kernel/drivers/iio/adc/ad7923.ko:
+kernel/drivers/iio/adc/ad7944.ko:
+kernel/drivers/iio/adc/ad7949.ko:
+kernel/drivers/iio/adc/ad799x.ko:
+kernel/drivers/iio/adc/ad9467.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/ade9000.ko:
+kernel/drivers/iio/adc/cc10001_adc.ko:
+kernel/drivers/iio/adc/envelope-detector.ko:
+kernel/drivers/iio/adc/gehc-pmc-adc.ko:
+kernel/drivers/iio/adc/hi8435.ko: kernel/drivers/iio/industrialio-triggered-event.ko
+kernel/drivers/iio/adc/hx711.ko:
+kernel/drivers/iio/adc/ina2xx-adc.ko:
+kernel/drivers/iio/adc/ltc2309.ko:
+kernel/drivers/iio/adc/ltc2471.ko:
+kernel/drivers/iio/adc/ltc2485.ko:
+kernel/drivers/iio/adc/ltc2496.ko: kernel/drivers/iio/adc/ltc2497-core.ko
+kernel/drivers/iio/adc/ltc2497-core.ko:
+kernel/drivers/iio/adc/ltc2497.ko: kernel/drivers/iio/adc/ltc2497-core.ko
+kernel/drivers/iio/adc/max1027.ko:
+kernel/drivers/iio/adc/max11100.ko:
+kernel/drivers/iio/adc/max1118.ko:
+kernel/drivers/iio/adc/max11205.ko: kernel/drivers/iio/adc/ad_sigma_delta.ko
+kernel/drivers/iio/adc/max11410.ko:
+kernel/drivers/iio/adc/max1241.ko:
+kernel/drivers/iio/adc/max1363.ko:
+kernel/drivers/iio/adc/max14001.ko:
+kernel/drivers/iio/adc/max34408.ko:
+kernel/drivers/iio/adc/max9611.ko:
+kernel/drivers/iio/adc/mcp320x.ko:
+kernel/drivers/iio/adc/mcp3422.ko:
+kernel/drivers/iio/adc/mcp3564.ko:
+kernel/drivers/iio/adc/mcp3911.ko:
+kernel/drivers/iio/adc/nau7802.ko:
+kernel/drivers/iio/adc/nct7201.ko:
+kernel/drivers/iio/adc/pac1921.ko:
+kernel/drivers/iio/adc/pac1934.ko:
+kernel/drivers/iio/adc/rtq6056.ko:
+kernel/drivers/iio/adc/rohm-bd79112.ko: kernel/drivers/iio/adc/industrialio-adc.ko
+kernel/drivers/iio/adc/rohm-bd79124.ko: kernel/drivers/iio/adc/industrialio-adc.ko
+kernel/drivers/iio/adc/sd_adc_modulator.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/adc/sophgo-cv1800b-adc.ko:
+kernel/drivers/iio/adc/ti-adc081c.ko:
+kernel/drivers/iio/adc/ti-adc0832.ko:
+kernel/drivers/iio/adc/ti-adc084s021.ko:
+kernel/drivers/iio/adc/ti-adc108s102.ko:
+kernel/drivers/iio/adc/ti-adc12138.ko:
+kernel/drivers/iio/adc/ti-adc128s052.ko:
+kernel/drivers/iio/adc/ti-adc161s626.ko:
+kernel/drivers/iio/adc/ti-ads1015.ko:
+kernel/drivers/iio/adc/ti-ads1018.ko:
+kernel/drivers/iio/adc/ti-ads1100.ko:
+kernel/drivers/iio/adc/ti-ads1119.ko:
+kernel/drivers/iio/adc/ti-ads124s08.ko:
+kernel/drivers/iio/adc/ti-ads1298.ko:
+kernel/drivers/iio/adc/ti-ads131e08.ko:
+kernel/drivers/iio/adc/ti-ads131m02.ko:
+kernel/drivers/iio/adc/ti-ads7138.ko:
+kernel/drivers/iio/adc/ti-ads7924.ko:
+kernel/drivers/iio/adc/ti-ads7950.ko:
+kernel/drivers/iio/adc/ti-ads8344.ko:
+kernel/drivers/iio/adc/ti-ads8688.ko:
+kernel/drivers/iio/adc/ti-lmp92064.ko:
+kernel/drivers/iio/adc/ti-tlc4541.ko:
+kernel/drivers/iio/adc/ti-tsc2046.ko:
+kernel/drivers/iio/adc/vf610_adc.ko:
+kernel/drivers/iio/adc/xilinx-xadc.ko:
+kernel/drivers/iio/addac/ad74115.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/addac/ad74413r.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/afe/iio-rescale.ko:
+kernel/drivers/iio/amplifiers/ad8366.ko:
+kernel/drivers/iio/amplifiers/ada4250.ko:
+kernel/drivers/iio/amplifiers/adl8113.ko:
+kernel/drivers/iio/amplifiers/hmc425a.ko:
+kernel/drivers/iio/cdc/ad7150.ko:
+kernel/drivers/iio/cdc/ad7746.ko:
+kernel/drivers/iio/chemical/ags02ma.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/chemical/atlas-sensor.ko:
+kernel/drivers/iio/chemical/atlas-ezo-sensor.ko:
+kernel/drivers/iio/chemical/bme680_core.ko:
+kernel/drivers/iio/chemical/bme680_i2c.ko: kernel/drivers/iio/chemical/bme680_core.ko
+kernel/drivers/iio/chemical/bme680_spi.ko: kernel/drivers/iio/chemical/bme680_core.ko
+kernel/drivers/iio/chemical/ccs811.ko:
+kernel/drivers/iio/chemical/ens160_core.ko:
+kernel/drivers/iio/chemical/ens160_i2c.ko: kernel/drivers/iio/chemical/ens160_core.ko
+kernel/drivers/iio/chemical/ens160_spi.ko: kernel/drivers/iio/chemical/ens160_core.ko
+kernel/drivers/iio/chemical/ams-iaq-core.ko:
+kernel/drivers/iio/chemical/scd30_core.ko:
+kernel/drivers/iio/chemical/scd30_i2c.ko: kernel/drivers/iio/chemical/scd30_core.ko kernel/lib/crc/crc8.ko
+kernel/drivers/iio/chemical/scd4x.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/chemical/sen0322.ko:
+kernel/drivers/iio/chemical/sunrise_co2.ko:
+kernel/drivers/iio/chemical/sgp30.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/chemical/sgp40.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/chemical/sps30.ko:
+kernel/drivers/iio/chemical/sps30_i2c.ko: kernel/drivers/iio/chemical/sps30.ko kernel/lib/crc/crc8.ko
+kernel/drivers/iio/chemical/vz89x.ko:
+kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko: kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko:
+kernel/drivers/iio/common/ms_sensors/ms_sensors_i2c.ko:
+kernel/drivers/iio/common/ssp_sensors/sensorhub.ko:
+kernel/drivers/iio/common/ssp_sensors/ssp_iio.ko: kernel/drivers/iio/common/ssp_sensors/sensorhub.ko
+kernel/drivers/iio/common/st_sensors/st_sensors_i2c.ko:
+kernel/drivers/iio/common/st_sensors/st_sensors_spi.ko:
+kernel/drivers/iio/common/st_sensors/st_sensors.ko:
+kernel/drivers/iio/dac/ad3530r.ko:
+kernel/drivers/iio/dac/ad3552r-hs.ko: kernel/drivers/iio/dac/ad3552r-common.ko kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/dac/ad3552r-common.ko:
+kernel/drivers/iio/dac/ad3552r.ko: kernel/drivers/iio/dac/ad3552r-common.ko
+kernel/drivers/iio/dac/ad5360.ko:
+kernel/drivers/iio/dac/ad5380.ko:
+kernel/drivers/iio/dac/ad5421.ko:
+kernel/drivers/iio/dac/ad5624r_spi.ko:
+kernel/drivers/iio/dac/ad5064.ko:
+kernel/drivers/iio/dac/ad5504.ko:
+kernel/drivers/iio/dac/ad5446.ko:
+kernel/drivers/iio/dac/ad5446-spi.ko: kernel/drivers/iio/dac/ad5446.ko
+kernel/drivers/iio/dac/ad5446-i2c.ko: kernel/drivers/iio/dac/ad5446.ko
+kernel/drivers/iio/dac/ad5449.ko:
+kernel/drivers/iio/dac/ad5592r-base.ko:
+kernel/drivers/iio/dac/ad5592r.ko: kernel/drivers/iio/dac/ad5592r-base.ko
+kernel/drivers/iio/dac/ad5593r.ko: kernel/drivers/iio/dac/ad5592r-base.ko
+kernel/drivers/iio/dac/ad5755.ko:
+kernel/drivers/iio/dac/ad5758.ko:
+kernel/drivers/iio/dac/ad5761.ko:
+kernel/drivers/iio/dac/ad5764.ko:
+kernel/drivers/iio/dac/ad5766.ko:
+kernel/drivers/iio/dac/ad5770r.ko:
+kernel/drivers/iio/dac/ad5791.ko:
+kernel/drivers/iio/dac/ad5686.ko:
+kernel/drivers/iio/dac/ad5686-spi.ko: kernel/drivers/iio/dac/ad5686.ko
+kernel/drivers/iio/dac/ad5696-i2c.ko: kernel/drivers/iio/dac/ad5686.ko
+kernel/drivers/iio/dac/ad7293.ko:
+kernel/drivers/iio/dac/ad7303.ko:
+kernel/drivers/iio/dac/ad8460.ko:
+kernel/drivers/iio/dac/ad8801.ko:
+kernel/drivers/iio/dac/ad9739a.ko: kernel/drivers/iio/industrialio-backend.ko
+kernel/drivers/iio/dac/rohm-bd79703.ko:
+kernel/drivers/iio/dac/dpot-dac.ko:
+kernel/drivers/iio/dac/ds4424.ko:
+kernel/drivers/iio/dac/ltc1660.ko:
+kernel/drivers/iio/dac/ltc2632.ko:
+kernel/drivers/iio/dac/ltc2664.ko:
+kernel/drivers/iio/dac/ltc2688.ko:
+kernel/drivers/iio/dac/m62332.ko:
+kernel/drivers/iio/dac/max517.ko:
+kernel/drivers/iio/dac/max22007.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/dac/max5522.ko:
+kernel/drivers/iio/dac/max5821.ko:
+kernel/drivers/iio/dac/mcp4725.ko:
+kernel/drivers/iio/dac/mcp4728.ko:
+kernel/drivers/iio/dac/mcp47feb02.ko:
+kernel/drivers/iio/dac/mcp4821.ko:
+kernel/drivers/iio/dac/mcp4922.ko:
+kernel/drivers/iio/dac/ti-dac082s085.ko:
+kernel/drivers/iio/dac/ti-dac5571.ko:
+kernel/drivers/iio/dac/ti-dac7311.ko:
+kernel/drivers/iio/dac/ti-dac7612.ko:
+kernel/drivers/iio/dac/vf610_dac.ko:
+kernel/drivers/iio/dummy/iio_dummy.ko: kernel/drivers/iio/industrialio-sw-device.ko kernel/drivers/iio/dummy/iio_dummy_evgen.ko
+kernel/drivers/iio/dummy/iio_dummy_evgen.ko:
+kernel/drivers/iio/gyro/adis16080.ko:
+kernel/drivers/iio/gyro/adis16130.ko:
+kernel/drivers/iio/gyro/adis16136.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/gyro/adis16260.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/gyro/adxrs290.ko:
+kernel/drivers/iio/gyro/adxrs450.ko:
+kernel/drivers/iio/gyro/bmg160_core.ko:
+kernel/drivers/iio/gyro/bmg160_i2c.ko: kernel/drivers/iio/gyro/bmg160_core.ko
+kernel/drivers/iio/gyro/bmg160_spi.ko: kernel/drivers/iio/gyro/bmg160_core.ko
+kernel/drivers/iio/gyro/fxas21002c_core.ko:
+kernel/drivers/iio/gyro/fxas21002c_i2c.ko: kernel/drivers/iio/gyro/fxas21002c_core.ko
+kernel/drivers/iio/gyro/fxas21002c_spi.ko: kernel/drivers/iio/gyro/fxas21002c_core.ko
+kernel/drivers/iio/gyro/hid-sensor-gyro-3d.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/gyro/mpu3050.ko:
+kernel/drivers/iio/gyro/itg3200.ko:
+kernel/drivers/iio/gyro/ssp_gyro_sensor.ko: kernel/drivers/iio/common/ssp_sensors/ssp_iio.ko kernel/drivers/iio/common/ssp_sensors/sensorhub.ko
+kernel/drivers/iio/gyro/st_gyro.ko: kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/gyro/st_gyro_i2c.ko: kernel/drivers/iio/gyro/st_gyro.ko kernel/drivers/iio/common/st_sensors/st_sensors_i2c.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/gyro/st_gyro_spi.ko: kernel/drivers/iio/gyro/st_gyro.ko kernel/drivers/iio/common/st_sensors/st_sensors_spi.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/filter/admv8818.ko:
+kernel/drivers/iio/frequency/ad9523.ko:
+kernel/drivers/iio/frequency/adf4350.ko:
+kernel/drivers/iio/frequency/adf4371.ko:
+kernel/drivers/iio/frequency/adf4377.ko:
+kernel/drivers/iio/frequency/admfm2000.ko:
+kernel/drivers/iio/frequency/admv1013.ko:
+kernel/drivers/iio/frequency/admv1014.ko:
+kernel/drivers/iio/frequency/admv4420.ko:
+kernel/drivers/iio/frequency/adrf6780.ko:
+kernel/drivers/iio/health/afe4403.ko:
+kernel/drivers/iio/health/afe4404.ko:
+kernel/drivers/iio/health/max30100.ko:
+kernel/drivers/iio/health/max30102.ko:
+kernel/drivers/iio/humidity/am2315.ko:
+kernel/drivers/iio/humidity/dht11.ko:
+kernel/drivers/iio/humidity/ens210.ko:
+kernel/drivers/iio/humidity/hdc100x.ko:
+kernel/drivers/iio/humidity/hdc2010.ko:
+kernel/drivers/iio/humidity/hdc3020.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/humidity/hid-sensor-humidity.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/humidity/hts221.ko:
+kernel/drivers/iio/humidity/hts221_i2c.ko: kernel/drivers/iio/humidity/hts221.ko
+kernel/drivers/iio/humidity/hts221_spi.ko: kernel/drivers/iio/humidity/hts221.ko
+kernel/drivers/iio/humidity/htu21.ko: kernel/drivers/iio/common/ms_sensors/ms_sensors_i2c.ko
+kernel/drivers/iio/humidity/si7005.ko:
+kernel/drivers/iio/humidity/si7020.ko:
+kernel/drivers/iio/imu/bmi160/bmi160_core.ko:
+kernel/drivers/iio/imu/bmi160/bmi160_i2c.ko: kernel/drivers/iio/imu/bmi160/bmi160_core.ko
+kernel/drivers/iio/imu/bmi160/bmi160_spi.ko: kernel/drivers/iio/imu/bmi160/bmi160_core.ko
+kernel/drivers/iio/imu/bmi270/bmi270_core.ko:
+kernel/drivers/iio/imu/bmi270/bmi270_i2c.ko: kernel/drivers/iio/imu/bmi270/bmi270_core.ko
+kernel/drivers/iio/imu/bmi270/bmi270_spi.ko: kernel/drivers/iio/imu/bmi270/bmi270_core.ko
+kernel/drivers/iio/imu/bmi323/bmi323_core.ko:
+kernel/drivers/iio/imu/bmi323/bmi323_i2c.ko: kernel/drivers/iio/imu/bmi323/bmi323_core.ko
+kernel/drivers/iio/imu/bmi323/bmi323_spi.ko: kernel/drivers/iio/imu/bmi323/bmi323_core.ko
+kernel/drivers/iio/imu/bno055/bno055.ko:
+kernel/drivers/iio/imu/bno055/bno055_i2c.ko: kernel/drivers/iio/imu/bno055/bno055.ko
+kernel/drivers/iio/imu/inv_icm42600/inv-icm42600.ko: kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_icm42600/inv-icm42600-i2c.ko: kernel/drivers/iio/imu/inv_icm42600/inv-icm42600.ko kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_icm42600/inv-icm42600-spi.ko: kernel/drivers/iio/imu/inv_icm42600/inv-icm42600.ko kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_icm45600/inv-icm45600.ko: kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_icm45600/inv-icm45600-i2c.ko: kernel/drivers/iio/imu/inv_icm45600/inv-icm45600.ko kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_icm45600/inv-icm45600-spi.ko: kernel/drivers/iio/imu/inv_icm45600/inv-icm45600.ko kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_mpu6050/inv-mpu6050.ko: kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_mpu6050/inv-mpu6050-i2c.ko: kernel/drivers/iio/imu/inv_mpu6050/inv-mpu6050.ko kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/inv_mpu6050/inv-mpu6050-spi.ko: kernel/drivers/iio/imu/inv_mpu6050/inv-mpu6050.ko kernel/drivers/iio/common/inv_sensors/inv_sensors_timestamp.ko
+kernel/drivers/iio/imu/smi330/smi330_core.ko:
+kernel/drivers/iio/imu/smi330/smi330_i2c.ko: kernel/drivers/iio/imu/smi330/smi330_core.ko
+kernel/drivers/iio/imu/smi330/smi330_spi.ko: kernel/drivers/iio/imu/smi330/smi330_core.ko
+kernel/drivers/iio/imu/st_lsm6dsx/st_lsm6dsx.ko:
+kernel/drivers/iio/imu/st_lsm6dsx/st_lsm6dsx_i2c.ko: kernel/drivers/iio/imu/st_lsm6dsx/st_lsm6dsx.ko
+kernel/drivers/iio/imu/st_lsm6dsx/st_lsm6dsx_spi.ko: kernel/drivers/iio/imu/st_lsm6dsx/st_lsm6dsx.ko
+kernel/drivers/iio/imu/st_lsm9ds0/st_lsm9ds0.ko: kernel/drivers/iio/magnetometer/st_magn.ko kernel/drivers/iio/accel/st_accel.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/imu/st_lsm9ds0/st_lsm9ds0_i2c.ko: kernel/drivers/iio/imu/st_lsm9ds0/st_lsm9ds0.ko kernel/drivers/iio/magnetometer/st_magn.ko kernel/drivers/iio/accel/st_accel.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/imu/st_lsm9ds0/st_lsm9ds0_spi.ko: kernel/drivers/iio/imu/st_lsm9ds0/st_lsm9ds0.ko kernel/drivers/iio/magnetometer/st_magn.ko kernel/drivers/iio/accel/st_accel.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/imu/adis16400.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/imu/adis16460.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/imu/adis16475.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/imu/adis16480.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/imu/adis16550.ko: kernel/drivers/iio/imu/adis_lib.ko
+kernel/drivers/iio/imu/adis_lib.ko:
+kernel/drivers/iio/imu/fxos8700_core.ko:
+kernel/drivers/iio/imu/fxos8700_i2c.ko: kernel/drivers/iio/imu/fxos8700_core.ko
+kernel/drivers/iio/imu/fxos8700_spi.ko: kernel/drivers/iio/imu/fxos8700_core.ko
+kernel/drivers/iio/imu/kmx61.ko:
+kernel/drivers/iio/imu/smi240.ko:
+kernel/drivers/iio/light/adjd_s311.ko:
+kernel/drivers/iio/light/adux1020.ko:
+kernel/drivers/iio/light/al3000a.ko:
+kernel/drivers/iio/light/al3010.ko:
+kernel/drivers/iio/light/al3320a.ko:
+kernel/drivers/iio/light/apds9160.ko:
+kernel/drivers/iio/light/apds9300.ko:
+kernel/drivers/iio/light/apds9306.ko: kernel/drivers/iio/industrialio-gts-helper.ko
+kernel/drivers/iio/light/apds9960.ko:
+kernel/drivers/iio/light/as73211.ko:
+kernel/drivers/iio/light/bh1745.ko: kernel/drivers/iio/industrialio-gts-helper.ko
+kernel/drivers/iio/light/bh1750.ko:
+kernel/drivers/iio/light/bh1780.ko:
+kernel/drivers/iio/light/cm32181.ko:
+kernel/drivers/iio/light/cm3232.ko:
+kernel/drivers/iio/light/cm3323.ko:
+kernel/drivers/iio/light/cm3605.ko:
+kernel/drivers/iio/light/cm36651.ko:
+kernel/drivers/iio/light/gp2ap002.ko:
+kernel/drivers/iio/light/gp2ap020a00f.ko:
+kernel/drivers/iio/light/hid-sensor-als.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/light/hid-sensor-prox.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/light/isl29018.ko:
+kernel/drivers/iio/light/isl29028.ko:
+kernel/drivers/iio/light/isl29125.ko:
+kernel/drivers/iio/light/isl76682.ko:
+kernel/drivers/iio/light/jsa1212.ko:
+kernel/drivers/iio/light/ltr390.ko:
+kernel/drivers/iio/light/ltr501.ko:
+kernel/drivers/iio/light/ltrf216a.ko:
+kernel/drivers/iio/light/lv0104cs.ko:
+kernel/drivers/iio/light/max44000.ko:
+kernel/drivers/iio/light/max44009.ko:
+kernel/drivers/iio/light/noa1305.ko:
+kernel/drivers/iio/light/opt3001.ko:
+kernel/drivers/iio/light/opt4001.ko:
+kernel/drivers/iio/light/opt4060.ko:
+kernel/drivers/iio/light/pa12203001.ko:
+kernel/drivers/iio/light/rohm-bu27034.ko: kernel/drivers/iio/industrialio-gts-helper.ko
+kernel/drivers/iio/light/rpr0521.ko:
+kernel/drivers/iio/light/si1133.ko:
+kernel/drivers/iio/light/si1145.ko:
+kernel/drivers/iio/light/stk3310.ko:
+kernel/drivers/iio/light/st_uvis25_core.ko:
+kernel/drivers/iio/light/st_uvis25_i2c.ko: kernel/drivers/iio/light/st_uvis25_core.ko
+kernel/drivers/iio/light/st_uvis25_spi.ko: kernel/drivers/iio/light/st_uvis25_core.ko
+kernel/drivers/iio/light/tcs3414.ko:
+kernel/drivers/iio/light/tcs3472.ko:
+kernel/drivers/iio/light/tsl2563.ko:
+kernel/drivers/iio/light/tsl2583.ko:
+kernel/drivers/iio/light/tsl2591.ko:
+kernel/drivers/iio/light/tsl2772.ko:
+kernel/drivers/iio/light/tsl4531.ko:
+kernel/drivers/iio/light/us5182d.ko:
+kernel/drivers/iio/light/vcnl4000.ko:
+kernel/drivers/iio/light/vcnl4035.ko:
+kernel/drivers/iio/light/veml3235.ko: kernel/drivers/iio/industrialio-gts-helper.ko
+kernel/drivers/iio/light/veml6030.ko: kernel/drivers/iio/industrialio-gts-helper.ko
+kernel/drivers/iio/light/veml6040.ko:
+kernel/drivers/iio/light/veml6046x00.ko:
+kernel/drivers/iio/light/veml6070.ko:
+kernel/drivers/iio/light/veml6075.ko:
+kernel/drivers/iio/light/vl6180.ko:
+kernel/drivers/iio/light/zopt2201.ko:
+kernel/drivers/iio/magnetometer/af8133j.ko:
+kernel/drivers/iio/magnetometer/ak8974.ko:
+kernel/drivers/iio/magnetometer/ak8975.ko:
+kernel/drivers/iio/magnetometer/als31300.ko:
+kernel/drivers/iio/magnetometer/bmc150_magn.ko:
+kernel/drivers/iio/magnetometer/bmc150_magn_i2c.ko: kernel/drivers/iio/magnetometer/bmc150_magn.ko
+kernel/drivers/iio/magnetometer/bmc150_magn_spi.ko: kernel/drivers/iio/magnetometer/bmc150_magn.ko
+kernel/drivers/iio/magnetometer/mag3110.ko:
+kernel/drivers/iio/magnetometer/hid-sensor-magn-3d.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/magnetometer/mmc35240.ko:
+kernel/drivers/iio/magnetometer/mmc5633.ko:
+kernel/drivers/iio/magnetometer/st_magn.ko: kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/magnetometer/st_magn_i2c.ko: kernel/drivers/iio/magnetometer/st_magn.ko kernel/drivers/iio/common/st_sensors/st_sensors_i2c.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/magnetometer/st_magn_spi.ko: kernel/drivers/iio/magnetometer/st_magn.ko kernel/drivers/iio/common/st_sensors/st_sensors_spi.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/magnetometer/tlv493d.ko:
+kernel/drivers/iio/magnetometer/hmc5843_core.ko:
+kernel/drivers/iio/magnetometer/hmc5843_i2c.ko: kernel/drivers/iio/magnetometer/hmc5843_core.ko
+kernel/drivers/iio/magnetometer/hmc5843_spi.ko: kernel/drivers/iio/magnetometer/hmc5843_core.ko
+kernel/drivers/iio/magnetometer/rm3100-core.ko:
+kernel/drivers/iio/magnetometer/rm3100-i2c.ko: kernel/drivers/iio/magnetometer/rm3100-core.ko
+kernel/drivers/iio/magnetometer/rm3100-spi.ko: kernel/drivers/iio/magnetometer/rm3100-core.ko
+kernel/drivers/iio/magnetometer/si7210.ko:
+kernel/drivers/iio/magnetometer/tmag5273.ko:
+kernel/drivers/iio/magnetometer/yamaha-yas530.ko:
+kernel/drivers/iio/multiplexer/iio-mux.ko:
+kernel/drivers/iio/orientation/hid-sensor-incl-3d.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/orientation/hid-sensor-rotation.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/position/hid-sensor-custom-intel-hinge.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/potentiometer/ad5110.ko:
+kernel/drivers/iio/potentiometer/ad5272.ko:
+kernel/drivers/iio/potentiometer/ds1803.ko:
+kernel/drivers/iio/potentiometer/max5432.ko:
+kernel/drivers/iio/potentiometer/max5481.ko:
+kernel/drivers/iio/potentiometer/max5487.ko:
+kernel/drivers/iio/potentiometer/mcp4018.ko:
+kernel/drivers/iio/potentiometer/mcp4131.ko:
+kernel/drivers/iio/potentiometer/mcp4531.ko:
+kernel/drivers/iio/potentiometer/mcp41010.ko:
+kernel/drivers/iio/potentiometer/tpl0102.ko:
+kernel/drivers/iio/potentiometer/x9250.ko:
+kernel/drivers/iio/potentiostat/lmp91000.ko:
+kernel/drivers/iio/pressure/abp060mg.ko:
+kernel/drivers/iio/pressure/abp2030pa.ko:
+kernel/drivers/iio/pressure/abp2030pa_i2c.ko: kernel/drivers/iio/pressure/abp2030pa.ko
+kernel/drivers/iio/pressure/abp2030pa_spi.ko: kernel/drivers/iio/pressure/abp2030pa.ko
+kernel/drivers/iio/pressure/adp810.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/pressure/rohm-bm1390.ko:
+kernel/drivers/iio/pressure/bmp280.ko:
+kernel/drivers/iio/pressure/bmp280-i2c.ko: kernel/drivers/iio/pressure/bmp280.ko
+kernel/drivers/iio/pressure/bmp280-spi.ko: kernel/drivers/iio/pressure/bmp280.ko
+kernel/drivers/iio/pressure/dlhl60d.ko:
+kernel/drivers/iio/pressure/dps310.ko:
+kernel/drivers/iio/pressure/hid-sensor-press.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/pressure/hp03.ko:
+kernel/drivers/iio/pressure/hp206c.ko:
+kernel/drivers/iio/pressure/hsc030pa.ko:
+kernel/drivers/iio/pressure/hsc030pa_i2c.ko: kernel/drivers/iio/pressure/hsc030pa.ko
+kernel/drivers/iio/pressure/hsc030pa_spi.ko: kernel/drivers/iio/pressure/hsc030pa.ko
+kernel/drivers/iio/pressure/icp10100.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/pressure/mpl115.ko:
+kernel/drivers/iio/pressure/mpl115_i2c.ko: kernel/drivers/iio/pressure/mpl115.ko
+kernel/drivers/iio/pressure/mpl115_spi.ko: kernel/drivers/iio/pressure/mpl115.ko
+kernel/drivers/iio/pressure/mpl3115.ko:
+kernel/drivers/iio/pressure/mprls0025pa.ko:
+kernel/drivers/iio/pressure/mprls0025pa_i2c.ko: kernel/drivers/iio/pressure/mprls0025pa.ko
+kernel/drivers/iio/pressure/mprls0025pa_spi.ko: kernel/drivers/iio/pressure/mprls0025pa.ko
+kernel/drivers/iio/pressure/ms5611_core.ko:
+kernel/drivers/iio/pressure/ms5611_i2c.ko: kernel/drivers/iio/pressure/ms5611_core.ko
+kernel/drivers/iio/pressure/ms5611_spi.ko: kernel/drivers/iio/pressure/ms5611_core.ko
+kernel/drivers/iio/pressure/ms5637.ko: kernel/drivers/iio/common/ms_sensors/ms_sensors_i2c.ko
+kernel/drivers/iio/pressure/sdp500.ko: kernel/lib/crc/crc8.ko
+kernel/drivers/iio/pressure/st_pressure.ko: kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/pressure/st_pressure_i2c.ko: kernel/drivers/iio/pressure/st_pressure.ko kernel/drivers/iio/common/st_sensors/st_sensors_i2c.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/pressure/st_pressure_spi.ko: kernel/drivers/iio/pressure/st_pressure.ko kernel/drivers/iio/common/st_sensors/st_sensors_spi.ko kernel/drivers/iio/common/st_sensors/st_sensors.ko
+kernel/drivers/iio/pressure/t5403.ko:
+kernel/drivers/iio/pressure/zpa2326.ko:
+kernel/drivers/iio/pressure/zpa2326_i2c.ko: kernel/drivers/iio/pressure/zpa2326.ko
+kernel/drivers/iio/pressure/zpa2326_spi.ko: kernel/drivers/iio/pressure/zpa2326.ko
+kernel/drivers/iio/proximity/as3935.ko:
+kernel/drivers/iio/proximity/d3323aa.ko:
+kernel/drivers/iio/proximity/hx9023s.ko:
+kernel/drivers/iio/proximity/irsd200.ko:
+kernel/drivers/iio/proximity/isl29501.ko:
+kernel/drivers/iio/proximity/pulsedlight-lidar-lite-v2.ko:
+kernel/drivers/iio/proximity/mb1232.ko:
+kernel/drivers/iio/proximity/ping.ko:
+kernel/drivers/iio/proximity/rfd77402.ko:
+kernel/drivers/iio/proximity/srf04.ko:
+kernel/drivers/iio/proximity/srf08.ko:
+kernel/drivers/iio/proximity/sx9310.ko: kernel/drivers/iio/proximity/sx_common.ko
+kernel/drivers/iio/proximity/sx9324.ko: kernel/drivers/iio/proximity/sx_common.ko
+kernel/drivers/iio/proximity/sx9360.ko: kernel/drivers/iio/proximity/sx_common.ko
+kernel/drivers/iio/proximity/sx_common.ko:
+kernel/drivers/iio/proximity/sx9500.ko:
+kernel/drivers/iio/proximity/vcnl3020.ko:
+kernel/drivers/iio/proximity/vl53l0x-i2c.ko:
+kernel/drivers/iio/proximity/aw96103.ko:
+kernel/drivers/iio/resolver/ad2s90.ko:
+kernel/drivers/iio/resolver/ad2s1200.ko:
+kernel/drivers/iio/resolver/ad2s1210.ko:
+kernel/drivers/iio/temperature/ltc2983.ko:
+kernel/drivers/iio/temperature/hid-sensor-temperature.ko: kernel/drivers/iio/common/hid-sensors/hid-sensor-trigger.ko kernel/drivers/iio/common/hid-sensors/hid-sensor-iio-common.ko kernel/drivers/hid/hid-sensor-hub.ko
+kernel/drivers/iio/temperature/maxim_thermocouple.ko:
+kernel/drivers/iio/temperature/max30208.ko:
+kernel/drivers/iio/temperature/max31856.ko:
+kernel/drivers/iio/temperature/max31865.ko:
+kernel/drivers/iio/temperature/mcp9600.ko:
+kernel/drivers/iio/temperature/mlx90614.ko:
+kernel/drivers/iio/temperature/mlx90632.ko:
+kernel/drivers/iio/temperature/mlx90635.ko:
+kernel/drivers/iio/temperature/tmp006.ko:
+kernel/drivers/iio/temperature/tmp007.ko:
+kernel/drivers/iio/temperature/tmp117.ko:
+kernel/drivers/iio/temperature/tsys01.ko: kernel/drivers/iio/common/ms_sensors/ms_sensors_i2c.ko
+kernel/drivers/iio/temperature/tsys02d.ko: kernel/drivers/iio/common/ms_sensors/ms_sensors_i2c.ko
+kernel/drivers/iio/trigger/iio-trig-hrtimer.ko: kernel/drivers/iio/industrialio-sw-trigger.ko
+kernel/drivers/iio/trigger/iio-trig-interrupt.ko:
+kernel/drivers/iio/trigger/iio-trig-sysfs.ko:
+kernel/drivers/iio/trigger/iio-trig-loop.ko: kernel/drivers/iio/industrialio-sw-trigger.ko
+kernel/drivers/iio/industrialio-gts-helper.ko:
+kernel/drivers/iio/industrialio-sw-device.ko:
+kernel/drivers/iio/industrialio-sw-trigger.ko:
+kernel/drivers/iio/industrialio-triggered-event.ko:
+kernel/drivers/iio/industrialio-backend.ko:
+kernel/drivers/input/gameport/gameport.ko:
+kernel/drivers/pps/clients/pps-ldisc.ko: kernel/drivers/pps/pps_core.ko
+kernel/drivers/pps/clients/pps-gpio.ko: kernel/drivers/pps/pps_core.ko
+kernel/drivers/pps/pps_core.ko:
+kernel/drivers/hwmon/hwmon.ko:
+kernel/drivers/hwmon/gpio-fan.ko: kernel/drivers/hwmon/hwmon.ko
+kernel/drivers/hwmon/pwm-fan.ko: kernel/drivers/hwmon/hwmon.ko
+kernel/drivers/bluetooth/hci_uart.ko: kernel/drivers/bluetooth/btintel.ko kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/bcm203x.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/bpa10x.ko: kernel/drivers/bluetooth/hci_uart.ko kernel/drivers/bluetooth/btintel.ko kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/bfusb.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btusb.ko: kernel/drivers/bluetooth/btrtl.ko kernel/drivers/bluetooth/btbcm.ko kernel/drivers/bluetooth/btmtk.ko kernel/drivers/bluetooth/btintel.ko kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btintel.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/ath3k.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btmrvl.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btbcm.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btrtl.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btmtk.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/bluetooth/btrsi.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/drivers/memstick/core/memstick.ko:
+kernel/drivers/memstick/core/ms_block.ko: kernel/drivers/memstick/core/memstick.ko
+kernel/drivers/memstick/core/mspro_block.ko: kernel/drivers/memstick/core/memstick.ko
+kernel/drivers/memstick/host/rtsx_usb_ms.ko: kernel/drivers/misc/cardreader/rtsx_usb.ko kernel/drivers/memstick/core/memstick.ko
+kernel/drivers/fwctl/fwctl.ko:
+kernel/drivers/ssb/ssb.ko:
+kernel/drivers/comedi/comedi_usb.ko: kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/comedi.ko:
+kernel/drivers/comedi/kcomedilib/kcomedilib.ko: kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/comedi_bond.ko: kernel/drivers/comedi/kcomedilib/kcomedilib.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/comedi_test.ko: kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/dt9812.ko: kernel/drivers/comedi/comedi_usb.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/ni_usb6501.ko: kernel/drivers/comedi/comedi_usb.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/usbdux.ko: kernel/drivers/comedi/comedi_usb.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/usbduxfast.ko: kernel/drivers/comedi/comedi_usb.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/usbduxsigma.ko: kernel/drivers/comedi/comedi_usb.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/vmk80xx.ko: kernel/drivers/comedi/comedi_usb.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/comedi_8255.ko: kernel/drivers/comedi/comedi.ko
+kernel/drivers/comedi/drivers/8255.ko: kernel/drivers/comedi/drivers/comedi_8255.ko kernel/drivers/comedi/comedi.ko
+kernel/drivers/gpib/agilent_82357a/agilent_82357a.ko: kernel/drivers/gpib/common/gpib_common.ko
+kernel/drivers/gpib/common/gpib_common.ko:
+kernel/drivers/gpib/eastwood/fluke_gpib.ko: kernel/drivers/gpib/nec7210/nec7210.ko kernel/drivers/gpib/common/gpib_common.ko
+kernel/drivers/gpib/lpvo_usb_gpib/lpvo_usb_gpib.ko: kernel/drivers/gpib/common/gpib_common.ko
+kernel/drivers/gpib/nec7210/nec7210.ko: kernel/drivers/gpib/common/gpib_common.ko
+kernel/drivers/gpib/ni_usb/ni_usb_gpib.ko: kernel/drivers/gpib/common/gpib_common.ko
+kernel/drivers/rpmsg/rpmsg_core.ko:
+kernel/drivers/rpmsg/rpmsg_char.ko: kernel/drivers/rpmsg/rpmsg_core.ko
+kernel/drivers/rpmsg/rpmsg_ctrl.ko: kernel/drivers/rpmsg/rpmsg_char.ko kernel/drivers/rpmsg/rpmsg_core.ko
+kernel/drivers/rpmsg/rpmsg_ns.ko: kernel/drivers/rpmsg/rpmsg_core.ko
+kernel/drivers/rpmsg/virtio_rpmsg_bus.ko: kernel/drivers/rpmsg/rpmsg_ns.ko kernel/drivers/rpmsg/rpmsg_core.ko
+kernel/drivers/gnss/gnss.ko:
+kernel/drivers/gnss/gnss-usb.ko: kernel/drivers/gnss/gnss.ko
+kernel/sound/core/snd-hwdep.ko:
+kernel/sound/core/snd-hrtimer.ko:
+kernel/sound/core/seq/snd-seq.ko:
+kernel/sound/core/seq/snd-seq-dummy.ko: kernel/sound/core/seq/snd-seq.ko
+kernel/sound/core/seq/snd-seq-midi.ko: kernel/sound/core/seq/snd-seq-midi-event.ko kernel/sound/core/seq/snd-seq.ko
+kernel/sound/core/seq/snd-seq-ump-client.ko: kernel/sound/core/seq/snd-seq.ko
+kernel/sound/core/seq/snd-seq-midi-event.ko: kernel/sound/core/seq/snd-seq.ko
+kernel/sound/core/seq/snd-seq-virmidi.ko: kernel/sound/core/seq/snd-seq-midi-event.ko kernel/sound/core/seq/snd-seq.ko
+kernel/sound/drivers/mpu401/snd-mpu401-uart.ko:
+kernel/sound/drivers/mpu401/snd-mpu401.ko: kernel/sound/drivers/mpu401/snd-mpu401-uart.ko
+kernel/sound/drivers/snd-dummy.ko:
+kernel/sound/drivers/snd-aloop.ko:
+kernel/sound/drivers/snd-virmidi.ko: kernel/sound/core/seq/snd-seq-virmidi.ko kernel/sound/core/seq/snd-seq-midi-event.ko kernel/sound/core/seq/snd-seq.ko
+kernel/sound/drivers/snd-pcmtest.ko:
+kernel/sound/drivers/snd-serial-u16550.ko:
+kernel/sound/drivers/snd-mtpav.ko:
+kernel/sound/pci/ac97/snd-ac97-codec.ko:
+kernel/sound/usb/misc/snd-ua101.ko: kernel/sound/usb/snd-usbmidi-lib.ko
+kernel/sound/usb/caiaq/snd-usb-caiaq.ko:
+kernel/sound/usb/6fire/snd-usb-6fire.ko:
+kernel/sound/usb/hiface/snd-usb-hiface.ko:
+kernel/sound/usb/bcd2000/snd-bcd2000.ko:
+kernel/sound/usb/snd-usb-audio.ko: kernel/sound/core/snd-hwdep.ko kernel/sound/usb/snd-usbmidi-lib.ko kernel/drivers/media/mc/mc.ko
+kernel/sound/usb/snd-usbmidi-lib.ko:
+kernel/sound/usb/line6/snd-usb-line6.ko: kernel/sound/core/snd-hwdep.ko
+kernel/sound/usb/line6/snd-usb-pod.ko: kernel/sound/usb/line6/snd-usb-line6.ko kernel/sound/core/snd-hwdep.ko
+kernel/sound/usb/line6/snd-usb-podhd.ko: kernel/sound/usb/line6/snd-usb-line6.ko kernel/sound/core/snd-hwdep.ko
+kernel/sound/usb/line6/snd-usb-toneport.ko: kernel/sound/usb/line6/snd-usb-line6.ko kernel/sound/core/snd-hwdep.ko
+kernel/sound/usb/line6/snd-usb-variax.ko: kernel/sound/usb/line6/snd-usb-line6.ko kernel/sound/core/snd-hwdep.ko
+kernel/sound/soc/codecs/snd-soc-ac97.ko: kernel/sound/pci/ac97/snd-ac97-codec.ko
+kernel/sound/soc/codecs/snd-soc-adau-utils.ko:
+kernel/sound/soc/codecs/snd-soc-adau1372.ko: kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1372-i2c.ko: kernel/sound/soc/codecs/snd-soc-adau1372.ko kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1372-spi.ko: kernel/sound/soc/codecs/snd-soc-adau1372.ko kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1373.ko: kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1701.ko: kernel/sound/soc/codecs/snd-soc-sigmadsp-i2c.ko kernel/sound/soc/codecs/snd-soc-sigmadsp.ko
+kernel/sound/soc/codecs/snd-soc-adau17x1.ko: kernel/sound/soc/codecs/snd-soc-sigmadsp-regmap.ko kernel/sound/soc/codecs/snd-soc-sigmadsp.ko kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1761.ko: kernel/sound/soc/codecs/snd-soc-adau17x1.ko kernel/sound/soc/codecs/snd-soc-sigmadsp-regmap.ko kernel/sound/soc/codecs/snd-soc-sigmadsp.ko kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1761-i2c.ko: kernel/sound/soc/codecs/snd-soc-adau1761.ko kernel/sound/soc/codecs/snd-soc-adau17x1.ko kernel/sound/soc/codecs/snd-soc-sigmadsp-regmap.ko kernel/sound/soc/codecs/snd-soc-sigmadsp.ko kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau1761-spi.ko: kernel/sound/soc/codecs/snd-soc-adau1761.ko kernel/sound/soc/codecs/snd-soc-adau17x1.ko kernel/sound/soc/codecs/snd-soc-sigmadsp-regmap.ko kernel/sound/soc/codecs/snd-soc-sigmadsp.ko kernel/sound/soc/codecs/snd-soc-adau-utils.ko
+kernel/sound/soc/codecs/snd-soc-adau7002.ko:
+kernel/sound/soc/codecs/snd-soc-adau7118.ko:
+kernel/sound/soc/codecs/snd-soc-adau7118-i2c.ko: kernel/sound/soc/codecs/snd-soc-adau7118.ko
+kernel/sound/soc/codecs/snd-soc-adau7118-hw.ko: kernel/sound/soc/codecs/snd-soc-adau7118.ko
+kernel/sound/soc/codecs/snd-soc-ak4104.ko:
+kernel/sound/soc/codecs/snd-soc-ak4118.ko:
+kernel/sound/soc/codecs/snd-soc-ak4375.ko:
+kernel/sound/soc/codecs/snd-soc-ak4458.ko:
+kernel/sound/soc/codecs/snd-soc-ak4554.ko:
+kernel/sound/soc/codecs/snd-soc-ak4613.ko:
+kernel/sound/soc/codecs/snd-soc-ak4619.ko:
+kernel/sound/soc/codecs/snd-soc-ak4642.ko:
+kernel/sound/soc/codecs/snd-soc-ak5386.ko:
+kernel/sound/soc/codecs/snd-soc-ak5558.ko:
+kernel/sound/soc/codecs/snd-soc-alc5623.ko:
+kernel/sound/soc/codecs/snd-soc-audio-iio-aux.ko:
+kernel/sound/soc/codecs/snd-soc-aw8738.ko:
+kernel/sound/soc/codecs/snd-soc-aw87390.ko: kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-aw88081.ko: kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko: kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-aw88395.ko: kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-aw88166.ko: kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-aw88261.ko: kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-aw88399.ko: kernel/sound/soc/codecs/snd-soc-aw88395-lib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-bd28623.ko:
+kernel/sound/soc/codecs/snd-soc-bt-sco.ko:
+kernel/sound/soc/codecs/snd-soc-chv3-codec.ko:
+kernel/sound/soc/codecs/snd-soc-cs-amp-lib.ko: kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l32.ko:
+kernel/sound/soc/codecs/snd-soc-cs35l33.ko:
+kernel/sound/soc/codecs/snd-soc-cs35l34.ko:
+kernel/sound/soc/codecs/snd-soc-cs35l35.ko:
+kernel/sound/soc/codecs/snd-soc-cs35l36.ko:
+kernel/sound/soc/codecs/snd-soc-cs35l41.ko: kernel/sound/soc/codecs/snd-soc-cs35l41-lib.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l41-lib.ko:
+kernel/sound/soc/codecs/snd-soc-cs35l41-spi.ko: kernel/sound/soc/codecs/snd-soc-cs35l41.ko kernel/sound/soc/codecs/snd-soc-cs35l41-lib.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l41-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs35l41.ko kernel/sound/soc/codecs/snd-soc-cs35l41-lib.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l45.ko: kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l45-spi.ko: kernel/sound/soc/codecs/snd-soc-cs35l45.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l45-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs35l45.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l56.ko: kernel/sound/soc/codecs/snd-soc-cs35l56-shared.ko kernel/sound/soc/codecs/snd-soc-cs-amp-lib.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l56-shared.ko: kernel/sound/soc/codecs/snd-soc-cs-amp-lib.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l56-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs35l56.ko kernel/sound/soc/codecs/snd-soc-cs35l56-shared.ko kernel/sound/soc/codecs/snd-soc-cs-amp-lib.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs35l56-spi.ko: kernel/sound/soc/codecs/snd-soc-cs35l56.ko kernel/sound/soc/codecs/snd-soc-cs35l56-shared.ko kernel/sound/soc/codecs/snd-soc-cs-amp-lib.ko kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs42l42.ko:
+kernel/sound/soc/codecs/snd-soc-cs42l42-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs42l42.ko
+kernel/sound/soc/codecs/snd-soc-cs42l51.ko:
+kernel/sound/soc/codecs/snd-soc-cs42l51-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs42l51.ko
+kernel/sound/soc/codecs/snd-soc-cs42l52.ko:
+kernel/sound/soc/codecs/snd-soc-cs42l56.ko:
+kernel/sound/soc/codecs/snd-soc-cs42l73.ko:
+kernel/sound/soc/codecs/snd-soc-cs42l83-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs42l42.ko
+kernel/sound/soc/codecs/snd-soc-cs42l84.ko:
+kernel/sound/soc/codecs/snd-soc-cs4234.ko:
+kernel/sound/soc/codecs/snd-soc-cs4265.ko:
+kernel/sound/soc/codecs/snd-soc-cs4270.ko:
+kernel/sound/soc/codecs/snd-soc-cs4271.ko:
+kernel/sound/soc/codecs/snd-soc-cs4271-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs4271.ko
+kernel/sound/soc/codecs/snd-soc-cs4271-spi.ko: kernel/sound/soc/codecs/snd-soc-cs4271.ko
+kernel/sound/soc/codecs/snd-soc-cs42xx8.ko:
+kernel/sound/soc/codecs/snd-soc-cs42xx8-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs42xx8.ko
+kernel/sound/soc/codecs/snd-soc-cs43130.ko:
+kernel/sound/soc/codecs/snd-soc-cs4341.ko:
+kernel/sound/soc/codecs/snd-soc-cs4349.ko:
+kernel/sound/soc/codecs/snd-soc-cs48l32.ko: kernel/sound/soc/codecs/snd-soc-wm-adsp.ko kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-cs53l30.ko:
+kernel/sound/soc/codecs/snd-soc-cs530x.ko:
+kernel/sound/soc/codecs/snd-soc-cs530x-i2c.ko: kernel/sound/soc/codecs/snd-soc-cs530x.ko
+kernel/sound/soc/codecs/snd-soc-cs530x-spi.ko: kernel/sound/soc/codecs/snd-soc-cs530x.ko
+kernel/sound/soc/codecs/snd-soc-cx2072x.ko:
+kernel/sound/soc/codecs/snd-soc-da7213.ko:
+kernel/sound/soc/codecs/snd-soc-es7134.ko:
+kernel/sound/soc/codecs/snd-soc-es7241.ko:
+kernel/sound/soc/codecs/snd-soc-es8311.ko:
+kernel/sound/soc/codecs/snd-soc-es8316.ko:
+kernel/sound/soc/codecs/snd-soc-es8323.ko:
+kernel/sound/soc/codecs/snd-soc-es8326.ko:
+kernel/sound/soc/codecs/snd-soc-es8328.ko:
+kernel/sound/soc/codecs/snd-soc-es8328-i2c.ko: kernel/sound/soc/codecs/snd-soc-es8328.ko
+kernel/sound/soc/codecs/snd-soc-es8328-spi.ko: kernel/sound/soc/codecs/snd-soc-es8328.ko
+kernel/sound/soc/codecs/snd-soc-es8375.ko:
+kernel/sound/soc/codecs/snd-soc-es8389.ko:
+kernel/sound/soc/codecs/snd-soc-fs-amp-lib.ko:
+kernel/sound/soc/codecs/snd-soc-fs210x.ko: kernel/sound/soc/codecs/snd-soc-fs-amp-lib.ko
+kernel/sound/soc/codecs/snd-soc-gtm601.ko:
+kernel/sound/soc/codecs/snd-soc-hda-codec.ko: kernel/sound/hda/core/ext/snd-hda-ext-core.ko kernel/sound/hda/common/snd-hda-codec.ko kernel/sound/hda/core/snd-hda-core.ko
+kernel/sound/soc/codecs/snd-soc-ics43432.ko:
+kernel/sound/soc/codecs/snd-soc-idt821034.ko:
+kernel/sound/soc/codecs/snd-soc-max9759.ko:
+kernel/sound/soc/codecs/snd-soc-max98088.ko:
+kernel/sound/soc/codecs/snd-soc-max98090.ko:
+kernel/sound/soc/codecs/snd-soc-max98357a.ko:
+kernel/sound/soc/codecs/snd-soc-max9867.ko:
+kernel/sound/soc/codecs/snd-soc-max98927.ko:
+kernel/sound/soc/codecs/snd-soc-max98520.ko:
+kernel/sound/soc/codecs/snd-soc-max98373.ko:
+kernel/sound/soc/codecs/snd-soc-max98373-i2c.ko: kernel/sound/soc/codecs/snd-soc-max98373.ko
+kernel/sound/soc/codecs/snd-soc-max98388.ko:
+kernel/sound/soc/codecs/snd-soc-max98390.ko:
+kernel/sound/soc/codecs/snd-soc-max98396.ko:
+kernel/sound/soc/codecs/snd-soc-max9860.ko:
+kernel/sound/soc/codecs/snd-soc-msm8916-digital.ko:
+kernel/sound/soc/codecs/snd-soc-mt6351.ko:
+kernel/sound/soc/codecs/snd-soc-mt6357.ko:
+kernel/sound/soc/codecs/snd-soc-mt6358.ko:
+kernel/sound/soc/codecs/snd-soc-mt6660.ko:
+kernel/sound/soc/codecs/snd-soc-nau8315.ko:
+kernel/sound/soc/codecs/snd-soc-nau8325.ko:
+kernel/sound/soc/codecs/snd-soc-nau8540.ko:
+kernel/sound/soc/codecs/snd-soc-nau8810.ko:
+kernel/sound/soc/codecs/snd-soc-nau8821.ko:
+kernel/sound/soc/codecs/snd-soc-nau8822.ko:
+kernel/sound/soc/codecs/snd-soc-nau8824.ko:
+kernel/sound/soc/codecs/snd-soc-ntp8835.ko: kernel/sound/soc/codecs/snd-soc-ntpfw.ko
+kernel/sound/soc/codecs/snd-soc-ntp8918.ko: kernel/sound/soc/codecs/snd-soc-ntpfw.ko
+kernel/sound/soc/codecs/snd-soc-ntpfw.ko:
+kernel/sound/soc/codecs/snd-soc-pcm1681.ko:
+kernel/sound/soc/codecs/snd-soc-pcm1754.ko:
+kernel/sound/soc/codecs/snd-soc-pcm179x-codec.ko:
+kernel/sound/soc/codecs/snd-soc-pcm1789-i2c.ko: kernel/sound/soc/codecs/snd-soc-pcm1789-codec.ko
+kernel/sound/soc/codecs/snd-soc-pcm1789-codec.ko:
+kernel/sound/soc/codecs/snd-soc-pcm179x-i2c.ko: kernel/sound/soc/codecs/snd-soc-pcm179x-codec.ko
+kernel/sound/soc/codecs/snd-soc-pcm179x-spi.ko: kernel/sound/soc/codecs/snd-soc-pcm179x-codec.ko
+kernel/sound/soc/codecs/snd-soc-pcm186x.ko:
+kernel/sound/soc/codecs/snd-soc-pcm186x-i2c.ko: kernel/sound/soc/codecs/snd-soc-pcm186x.ko
+kernel/sound/soc/codecs/snd-soc-pcm186x-spi.ko: kernel/sound/soc/codecs/snd-soc-pcm186x.ko
+kernel/sound/soc/codecs/snd-soc-pcm3060.ko:
+kernel/sound/soc/codecs/snd-soc-pcm3060-i2c.ko: kernel/sound/soc/codecs/snd-soc-pcm3060.ko
+kernel/sound/soc/codecs/snd-soc-pcm3060-spi.ko: kernel/sound/soc/codecs/snd-soc-pcm3060.ko
+kernel/sound/soc/codecs/snd-soc-pcm3168a.ko:
+kernel/sound/soc/codecs/snd-soc-pcm3168a-i2c.ko: kernel/sound/soc/codecs/snd-soc-pcm3168a.ko
+kernel/sound/soc/codecs/snd-soc-pcm3168a-spi.ko: kernel/sound/soc/codecs/snd-soc-pcm3168a.ko
+kernel/sound/soc/codecs/snd-soc-pcm5102a.ko:
+kernel/sound/soc/codecs/snd-soc-pcm512x.ko:
+kernel/sound/soc/codecs/snd-soc-pcm512x-i2c.ko: kernel/sound/soc/codecs/snd-soc-pcm512x.ko
+kernel/sound/soc/codecs/snd-soc-pcm512x-spi.ko: kernel/sound/soc/codecs/snd-soc-pcm512x.ko
+kernel/sound/soc/codecs/snd-soc-pcm6240.ko:
+kernel/sound/soc/codecs/snd-soc-peb2466.ko:
+kernel/sound/soc/codecs/snd-soc-rl6231.ko:
+kernel/sound/soc/codecs/snd-soc-rt5575.ko:
+kernel/sound/soc/codecs/snd-soc-rt5616.ko: kernel/sound/soc/codecs/snd-soc-rl6231.ko
+kernel/sound/soc/codecs/snd-soc-rt5631.ko:
+kernel/sound/soc/codecs/snd-soc-rt5640.ko: kernel/sound/soc/codecs/snd-soc-rl6231.ko
+kernel/sound/soc/codecs/snd-soc-rt5659.ko: kernel/sound/soc/codecs/snd-soc-rl6231.ko
+kernel/sound/soc/codecs/snd-soc-rt9120.ko:
+kernel/sound/soc/codecs/snd-soc-rt9123.ko:
+kernel/sound/soc/codecs/snd-soc-rt9123p.ko:
+kernel/sound/soc/codecs/snd-soc-rtq9124.ko:
+kernel/sound/soc/codecs/snd-soc-rtq9128.ko:
+kernel/sound/soc/codecs/snd-soc-sgtl5000.ko:
+kernel/sound/soc/codecs/snd-soc-sigmadsp.ko:
+kernel/sound/soc/codecs/snd-soc-sigmadsp-i2c.ko: kernel/sound/soc/codecs/snd-soc-sigmadsp.ko
+kernel/sound/soc/codecs/snd-soc-sigmadsp-regmap.ko: kernel/sound/soc/codecs/snd-soc-sigmadsp.ko
+kernel/sound/soc/codecs/snd-soc-sma1303.ko:
+kernel/sound/soc/codecs/snd-soc-sma1307.ko:
+kernel/sound/soc/codecs/snd-soc-src4xxx.ko:
+kernel/sound/soc/codecs/snd-soc-src4xxx-i2c.ko: kernel/sound/soc/codecs/snd-soc-src4xxx.ko
+kernel/sound/soc/codecs/snd-soc-ssm2305.ko:
+kernel/sound/soc/codecs/snd-soc-ssm2518.ko:
+kernel/sound/soc/codecs/snd-soc-ssm2602.ko:
+kernel/sound/soc/codecs/snd-soc-ssm2602-spi.ko: kernel/sound/soc/codecs/snd-soc-ssm2602.ko
+kernel/sound/soc/codecs/snd-soc-ssm2602-i2c.ko: kernel/sound/soc/codecs/snd-soc-ssm2602.ko
+kernel/sound/soc/codecs/snd-soc-ssm3515.ko:
+kernel/sound/soc/codecs/snd-soc-ssm4567.ko:
+kernel/sound/soc/codecs/snd-soc-sta32x.ko:
+kernel/sound/soc/codecs/snd-soc-sta350.ko:
+kernel/sound/soc/codecs/snd-soc-sti-sas.ko:
+kernel/sound/soc/codecs/snd-soc-tas2552.ko:
+kernel/sound/soc/codecs/snd-soc-tas2562.ko:
+kernel/sound/soc/codecs/snd-soc-tas2764.ko: kernel/drivers/hwmon/hwmon.ko
+kernel/sound/soc/codecs/snd-soc-tas2780.ko:
+kernel/sound/soc/codecs/snd-soc-tas2781-comlib.ko:
+kernel/sound/soc/codecs/snd-soc-tas2781-comlib-i2c.ko: kernel/sound/soc/codecs/snd-soc-tas2781-comlib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-tas2781-fmwlib.ko: kernel/sound/soc/codecs/snd-soc-tas2781-comlib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-tas2781-i2c.ko: kernel/sound/soc/codecs/snd-soc-tas2781-comlib-i2c.ko kernel/sound/soc/codecs/snd-soc-tas2781-fmwlib.ko kernel/sound/soc/codecs/snd-soc-tas2781-comlib.ko kernel/lib/crc/crc8.ko
+kernel/sound/soc/codecs/snd-soc-tas5086.ko:
+kernel/sound/soc/codecs/snd-soc-tas571x.ko:
+kernel/sound/soc/codecs/snd-soc-tas5720.ko:
+kernel/sound/soc/codecs/snd-soc-tas5805m.ko:
+kernel/sound/soc/codecs/snd-soc-tas6424.ko:
+kernel/sound/soc/codecs/snd-soc-tda7419.ko:
+kernel/sound/soc/codecs/snd-soc-tas2770.ko: kernel/drivers/hwmon/hwmon.ko
+kernel/sound/soc/codecs/snd-soc-tfa9879.ko:
+kernel/sound/soc/codecs/snd-soc-tfa989x.ko:
+kernel/sound/soc/codecs/snd-soc-tlv320adc3xxx.ko:
+kernel/sound/soc/codecs/snd-soc-tlv320aic23.ko:
+kernel/sound/soc/codecs/snd-soc-tlv320aic23-i2c.ko: kernel/sound/soc/codecs/snd-soc-tlv320aic23.ko
+kernel/sound/soc/codecs/snd-soc-tlv320aic23-spi.ko: kernel/sound/soc/codecs/snd-soc-tlv320aic23.ko
+kernel/sound/soc/codecs/snd-soc-tlv320aic31xx.ko:
+kernel/sound/soc/codecs/snd-soc-tlv320aic32x4.ko:
+kernel/sound/soc/codecs/snd-soc-tlv320aic32x4-i2c.ko: kernel/sound/soc/codecs/snd-soc-tlv320aic32x4.ko
+kernel/sound/soc/codecs/snd-soc-tlv320aic32x4-spi.ko: kernel/sound/soc/codecs/snd-soc-tlv320aic32x4.ko
+kernel/sound/soc/codecs/snd-soc-tlv320aic3x.ko:
+kernel/sound/soc/codecs/snd-soc-tlv320aic3x-i2c.ko: kernel/sound/soc/codecs/snd-soc-tlv320aic3x.ko
+kernel/sound/soc/codecs/snd-soc-tlv320aic3x-spi.ko: kernel/sound/soc/codecs/snd-soc-tlv320aic3x.ko
+kernel/sound/soc/codecs/snd-soc-tlv320adcx140.ko:
+kernel/sound/soc/codecs/snd-soc-tscs42xx.ko:
+kernel/sound/soc/codecs/snd-soc-tscs454.ko:
+kernel/sound/soc/codecs/snd-soc-ts3a227e.ko:
+kernel/sound/soc/codecs/snd-soc-uda1334.ko:
+kernel/sound/soc/codecs/snd-soc-uda1342.ko:
+kernel/sound/soc/codecs/snd-soc-wm8510.ko:
+kernel/sound/soc/codecs/snd-soc-wm8523.ko:
+kernel/sound/soc/codecs/snd-soc-wm8524.ko:
+kernel/sound/soc/codecs/snd-soc-wm8580.ko:
+kernel/sound/soc/codecs/snd-soc-wm8711.ko:
+kernel/sound/soc/codecs/snd-soc-wm8728.ko:
+kernel/sound/soc/codecs/snd-soc-wm8731.ko:
+kernel/sound/soc/codecs/snd-soc-wm8731-i2c.ko: kernel/sound/soc/codecs/snd-soc-wm8731.ko
+kernel/sound/soc/codecs/snd-soc-wm8731-spi.ko: kernel/sound/soc/codecs/snd-soc-wm8731.ko
+kernel/sound/soc/codecs/snd-soc-wm8737.ko:
+kernel/sound/soc/codecs/snd-soc-wm8741.ko:
+kernel/sound/soc/codecs/snd-soc-wm8750.ko:
+kernel/sound/soc/codecs/snd-soc-wm8753.ko:
+kernel/sound/soc/codecs/snd-soc-wm8770.ko:
+kernel/sound/soc/codecs/snd-soc-wm8776.ko:
+kernel/sound/soc/codecs/snd-soc-wm8782.ko:
+kernel/sound/soc/codecs/snd-soc-wm8804.ko:
+kernel/sound/soc/codecs/snd-soc-wm8804-i2c.ko: kernel/sound/soc/codecs/snd-soc-wm8804.ko
+kernel/sound/soc/codecs/snd-soc-wm8804-spi.ko: kernel/sound/soc/codecs/snd-soc-wm8804.ko
+kernel/sound/soc/codecs/snd-soc-wm8903.ko:
+kernel/sound/soc/codecs/snd-soc-wm8904.ko:
+kernel/sound/soc/codecs/snd-soc-wm8940.ko:
+kernel/sound/soc/codecs/snd-soc-wm8960.ko:
+kernel/sound/soc/codecs/snd-soc-wm8961.ko:
+kernel/sound/soc/codecs/snd-soc-wm8962.ko:
+kernel/sound/soc/codecs/snd-soc-wm8974.ko:
+kernel/sound/soc/codecs/snd-soc-wm8978.ko:
+kernel/sound/soc/codecs/snd-soc-wm8985.ko:
+kernel/sound/soc/codecs/snd-soc-wm-adsp.ko: kernel/drivers/firmware/cirrus/cs_dsp.ko
+kernel/sound/soc/codecs/snd-soc-zl38060.ko:
+kernel/sound/soc/codecs/snd-soc-max98504.ko:
+kernel/sound/soc/codecs/snd-soc-tpa6130a2.ko:
+kernel/sound/soc/codecs/snd-soc-lpass-macro-common.ko:
+kernel/sound/soc/codecs/snd-soc-lpass-wsa-macro.ko: kernel/sound/soc/codecs/snd-soc-lpass-macro-common.ko
+kernel/sound/soc/codecs/snd-soc-lpass-va-macro.ko: kernel/sound/soc/codecs/snd-soc-lpass-macro-common.ko
+kernel/sound/soc/codecs/snd-soc-lpass-rx-macro.ko: kernel/sound/soc/codecs/snd-soc-lpass-macro-common.ko
+kernel/sound/soc/codecs/snd-soc-lpass-tx-macro.ko: kernel/sound/soc/codecs/snd-soc-lpass-macro-common.ko
+kernel/sound/soc/generic/snd-soc-audio-graph-card2-custom-sample.ko:
+kernel/sound/soc/generic/snd-soc-test-component.ko:
+kernel/sound/soc/adi/snd-soc-adi-axi-i2s.ko:
+kernel/sound/soc/adi/snd-soc-adi-axi-spdif.ko:
+kernel/sound/soc/bcm/snd-soc-63xx.ko:
+kernel/sound/soc/dwc/designware_i2s.ko:
+kernel/sound/hda/core/snd-hda-core.ko:
+kernel/sound/hda/core/ext/snd-hda-ext-core.ko: kernel/sound/hda/core/snd-hda-core.ko
+kernel/sound/hda/common/snd-hda-codec.ko: kernel/sound/hda/core/snd-hda-core.ko
+kernel/net/802/psnap.ko: kernel/net/llc/llc.ko
+kernel/net/802/stp.ko: kernel/net/llc/llc.ko
+kernel/net/sched/cls_cgroup.ko:
+kernel/net/netfilter/nf_conntrack.ko: kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_conntrack_ftp.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_conntrack_tftp.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_nat.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_nat_ftp.ko: kernel/net/netfilter/nf_conntrack_ftp.ko kernel/net/netfilter/nf_nat.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_nat_tftp.ko: kernel/net/netfilter/nf_conntrack_tftp.ko kernel/net/netfilter/nf_nat.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_synproxy_core.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nf_conncount.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nft_connlimit.ko: kernel/net/netfilter/nf_conncount.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nft_ct.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nft_limit.ko:
+kernel/net/netfilter/nft_nat.ko: kernel/net/netfilter/nf_nat.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nft_quota.ko:
+kernel/net/netfilter/nft_reject.ko:
+kernel/net/netfilter/nft_reject_inet.ko: kernel/net/ipv4/netfilter/nf_reject_ipv4.ko kernel/net/ipv6/netfilter/nf_reject_ipv6.ko kernel/net/netfilter/nft_reject.ko kernel/net/ipv6/ipv6.ko
+kernel/net/netfilter/nft_reject_netdev.ko: kernel/net/ipv4/netfilter/nf_reject_ipv4.ko kernel/net/ipv6/netfilter/nf_reject_ipv6.ko kernel/net/netfilter/nft_reject.ko kernel/net/ipv6/ipv6.ko
+kernel/net/netfilter/nft_tunnel.ko:
+kernel/net/netfilter/nft_log.ko:
+kernel/net/netfilter/nft_masq.ko: kernel/net/netfilter/nf_nat.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nft_redir.ko: kernel/net/netfilter/nf_nat.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/nft_chain_nat.ko: kernel/net/netfilter/nf_nat.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/xt_addrtype.ko:
+kernel/net/netfilter/xt_conntrack.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/xt_hl.ko:
+kernel/net/netfilter/xt_ipvs.ko: kernel/net/netfilter/ipvs/ip_vs.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/ipvs/ip_vs.ko: kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/netfilter/ipvs/ip_vs_rr.ko: kernel/net/netfilter/ipvs/ip_vs.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko:
+kernel/net/ipv4/netfilter/nf_socket_ipv4.ko:
+kernel/net/ipv4/netfilter/nf_reject_ipv4.ko:
+kernel/net/ipv4/netfilter/nft_reject_ipv4.ko: kernel/net/ipv4/netfilter/nf_reject_ipv4.ko kernel/net/netfilter/nft_reject.ko
+kernel/net/ipv4/ip_tunnel.ko:
+kernel/net/ipv4/ipip.ko: kernel/net/ipv4/tunnel4.ko kernel/net/ipv4/ip_tunnel.ko
+kernel/net/ipv4/udp_tunnel.ko:
+kernel/net/ipv4/esp4.ko: kernel/net/xfrm/xfrm_algo.ko
+kernel/net/ipv4/tunnel4.ko:
+kernel/net/xfrm/xfrm_algo.ko:
+kernel/net/xfrm/xfrm_user.ko: kernel/net/xfrm/xfrm_algo.ko
+kernel/net/xfrm/xfrm_ipcomp.ko: kernel/net/xfrm/xfrm_algo.ko
+kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko:
+kernel/net/ipv6/netfilter/nf_socket_ipv6.ko: kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/netfilter/nf_reject_ipv6.ko: kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/netfilter/nft_reject_ipv6.ko: kernel/net/ipv6/netfilter/nf_reject_ipv6.ko kernel/net/netfilter/nft_reject.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/netfilter/ip6t_ah.ko:
+kernel/net/ipv6/netfilter/ip6t_eui64.ko:
+kernel/net/ipv6/netfilter/ip6t_frag.ko:
+kernel/net/ipv6/netfilter/ip6t_ipv6header.ko:
+kernel/net/ipv6/netfilter/ip6t_mh.ko:
+kernel/net/ipv6/netfilter/ip6t_hbh.ko:
+kernel/net/ipv6/netfilter/ip6t_rt.ko:
+kernel/net/ipv6/netfilter/ip6t_srh.ko:
+kernel/net/ipv6/netfilter/ip6t_SYNPROXY.ko: kernel/net/netfilter/nf_synproxy_core.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko
+kernel/net/ipv6/ipv6.ko:
+kernel/net/ipv6/ah6.ko: kernel/net/xfrm/xfrm_algo.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/esp6.ko: kernel/net/xfrm/xfrm_algo.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/ipcomp6.ko: kernel/net/ipv6/xfrm6_tunnel.ko kernel/net/ipv6/tunnel6.ko kernel/net/xfrm/xfrm_ipcomp.ko kernel/net/xfrm/xfrm_algo.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/xfrm6_tunnel.ko: kernel/net/ipv6/tunnel6.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/tunnel6.ko:
+kernel/net/ipv6/ip6_vti.ko: kernel/net/ipv6/ip6_tunnel.ko kernel/net/ipv6/xfrm6_tunnel.ko kernel/net/ipv6/tunnel6.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/sit.ko: kernel/net/ipv4/tunnel4.ko kernel/net/ipv4/ip_tunnel.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/ip6_tunnel.ko: kernel/net/ipv6/tunnel6.ko kernel/net/ipv6/ipv6.ko
+kernel/net/ipv6/ip6_udp_tunnel.ko:
+kernel/net/packet/af_packet_diag.ko:
+kernel/net/8021q/8021q.ko:
+kernel/net/wireless/cfg80211.ko:
+kernel/net/llc/llc.ko:
+kernel/net/bridge/netfilter/nft_meta_bridge.ko: kernel/net/bridge/bridge.ko kernel/net/802/stp.ko kernel/net/llc/llc.ko kernel/net/ipv6/ipv6.ko
+kernel/net/bridge/netfilter/nft_reject_bridge.ko: kernel/net/bridge/bridge.ko kernel/net/802/stp.ko kernel/net/llc/llc.ko kernel/net/ipv4/netfilter/nf_reject_ipv4.ko kernel/net/ipv6/netfilter/nf_reject_ipv6.ko kernel/net/netfilter/nft_reject.ko kernel/net/ipv6/ipv6.ko
+kernel/net/bridge/netfilter/nf_conntrack_bridge.ko: kernel/net/bridge/bridge.ko kernel/net/802/stp.ko kernel/net/llc/llc.ko kernel/net/netfilter/nf_conntrack.ko kernel/net/ipv6/netfilter/nf_defrag_ipv6.ko kernel/net/ipv4/netfilter/nf_defrag_ipv4.ko kernel/net/ipv6/ipv6.ko
+kernel/net/bridge/netfilter/ebt_802_3.ko:
+kernel/net/bridge/netfilter/ebt_among.ko:
+kernel/net/bridge/netfilter/ebt_arp.ko:
+kernel/net/bridge/netfilter/ebt_ip.ko:
+kernel/net/bridge/netfilter/ebt_ip6.ko:
+kernel/net/bridge/netfilter/ebt_limit.ko:
+kernel/net/bridge/netfilter/ebt_mark_m.ko:
+kernel/net/bridge/netfilter/ebt_pkttype.ko:
+kernel/net/bridge/netfilter/ebt_stp.ko:
+kernel/net/bridge/netfilter/ebt_vlan.ko:
+kernel/net/bridge/netfilter/ebt_arpreply.ko:
+kernel/net/bridge/netfilter/ebt_mark.ko:
+kernel/net/bridge/netfilter/ebt_dnat.ko:
+kernel/net/bridge/netfilter/ebt_redirect.ko:
+kernel/net/bridge/netfilter/ebt_snat.ko:
+kernel/net/bridge/netfilter/ebt_log.ko:
+kernel/net/bridge/netfilter/ebt_nflog.ko:
+kernel/net/bridge/bridge.ko: kernel/net/802/stp.ko kernel/net/llc/llc.ko kernel/net/ipv6/ipv6.ko
+kernel/net/bridge/br_netfilter.ko: kernel/net/bridge/bridge.ko kernel/net/802/stp.ko kernel/net/llc/llc.ko kernel/net/ipv6/ipv6.ko
+kernel/net/appletalk/appletalk.ko: kernel/net/802/psnap.ko kernel/net/llc/llc.ko
+kernel/net/can/can.ko:
+kernel/net/can/can-raw.ko: kernel/net/can/can.ko
+kernel/net/can/can-bcm.ko: kernel/net/can/can.ko
+kernel/net/can/can-gw.ko: kernel/net/can/can.ko
+kernel/net/can/j1939/can-j1939.ko: kernel/net/can/can.ko
+kernel/net/can/can-isotp.ko: kernel/net/can/can.ko
+kernel/net/bluetooth/bluetooth.ko:
+kernel/net/bluetooth/rfcomm/rfcomm.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/net/bluetooth/bnep/bnep.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/net/bluetooth/hidp/hidp.ko: kernel/net/bluetooth/bluetooth.ko
+kernel/net/sunrpc/sunrpc.ko:
+kernel/net/sunrpc/auth_gss/auth_rpcgss.ko: kernel/net/sunrpc/sunrpc.ko
+kernel/net/sunrpc/auth_gss/rpcsec_gss_krb5.ko: kernel/net/sunrpc/auth_gss/auth_rpcgss.ko kernel/net/sunrpc/sunrpc.ko
+kernel/net/rxrpc/rxrpc.ko: kernel/net/ipv6/ip6_udp_tunnel.ko kernel/net/ipv4/udp_tunnel.ko
+kernel/net/mac80211/mac80211.ko: kernel/net/wireless/cfg80211.ko kernel/lib/crypto/libarc4.ko
+kernel/net/nfc/nfc.ko:
+kernel/net/nfc/nci/nci.ko: kernel/net/nfc/nfc.ko
+kernel/net/nfc/nci/nci_spi.ko: kernel/lib/crc/crc-ccitt.ko
+kernel/net/nfc/nci/nci_uart.ko:
+kernel/net/nfc/hci/hci.ko: kernel/net/nfc/nfc.ko
+kernel/net/nfc/nfc_digital.ko: kernel/lib/crc/crc-ccitt.ko kernel/net/nfc/nfc.ko
